@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ps-1",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Perché su computer il sito sembra veloce ma su PageSpeed Mobile il punteggio è basso?",
+    "answer": "Google PageSpeed testa la versione mobile simulando uno smartphone di fascia media su rete 4G. Immagini troppo pesanti, font esterni e script che bloccano il rendering pesano molto di più su telefono che su un PC collegato in fibra."
+  },
+  {
+    "id": "ps-2",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Quali sono i valori considerati buoni per i Core Web Vitals?",
+    "answer": "Secondo web.dev di Google, le soglie consigliate al 75° percentile sono: LCP entro 2,5 secondi, INP pari o inferiore a 200 millisecondi e CLS pari o inferiore a 0,1."
+  }
+]

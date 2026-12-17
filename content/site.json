@@ -1,0 +1,102 @@
+{
+  "site_name": "Guide Pi.Gi Service",
+  "brand": "Pi.Gi Service",
+  "tagline": "Guide pratiche per imprese, ristoranti, casa e viaggi",
+  "description": "Guide indipendenti, chiare e verificate su fonti ufficiali per PMI, ristoranti, risparmio domestico, diritti dei consumatori e viaggi all'estero.",
+  "base_url": "https://gheocapaula1000-code.github.io/pigiservice-blog",
+  "main_site_url": "https://pigiservice.com/",
+  "email": "info@pigiservice.com",
+  "piva": "05770260288",
+  "city": "Padova",
+  "sendm8_action": "https://sendm8.com/f/9aya7g74hh",
+  "niches": [
+    {
+      "slug": "pmi-ristoranti",
+      "name": "PMI, Partite IVA e Ristoranti",
+      "short_name": "PMI e Ristoranti",
+      "color": "#0F4C81",
+      "bg": "#EFF6FF",
+      "description": "Guide tecniche e operative per velocizzare siti aziendali, gestire prenotazioni dirette senza commissioni e migliorare la presenza locale su Google Maps.",
+      "tools": [
+        {
+          "name": "OneQuix",
+          "url": "https://onequix.com/",
+          "desc": "Velocizzazione siti, accessibilità, passaggio post-Quandoo e Google Maps a prezzo fisso una tantum."
+        },
+        {
+          "name": "BastaUno",
+          "url": "https://bastauno.com/",
+          "desc": "Fatturazione elettronica semplice per PMI e forfettari."
+        },
+        {
+          "name": "NewFill",
+          "url": "https://newfill.app/",
+          "desc": "Buoni regalo, pacchetti clienti e tessere digitali per centri e attività."
+        },
+        {
+          "name": "UEradar",
+          "url": "https://ueradar.com/",
+          "desc": "Monitoraggio bandi e agevolazioni per imprese e professionisti."
+        }
+      ]
+    },
+    {
+      "slug": "risparmio-diritti",
+      "name": "Risparmio Casa, Bollette e Diritti",
+      "short_name": "Casa e Diritti",
+      "color": "#166534",
+      "bg": "#F0FDF4",
+      "description": "Strumenti concreti per leggere le bollette luce e gas, confrontare le offerte pubbliche e gestire disdette e recessi nel rispetto delle norme vigenti.",
+      "tools": [
+        {
+          "name": "Wyloni",
+          "url": "https://wyloni.com/",
+          "desc": "Calcolatori e guide pratiche per orientarsi tra spese, bollette e adempimenti quotidiani."
+        },
+        {
+          "name": "DirittiOk",
+          "url": "https://dirittiok.com/",
+          "desc": "Supporto pratico per reclami, disdette e tutela dei consumatori."
+        }
+      ]
+    },
+    {
+      "slug": "viaggi-esim-assicurazioni",
+      "name": "Viaggi, eSIM e Assicurazioni",
+      "short_name": "Viaggi e eSIM",
+      "color": "#9A3412",
+      "bg": "#FFF7ED",
+      "description": "Cosa verificare prima di partire fuori dall'Europa: connettività dati con eSIM, regole sul roaming e lettura consapevole delle polizze viaggio.",
+      "tools": []
+    }
+  ],
+  "free_tools": [
+    {
+      "file": "calcolatore-commissioni-ristorante.html",
+      "niche": "pmi-ristoranti",
+      "badge": "PMI e Ristoranti",
+      "color": "#0F4C81",
+      "bg": "#EFF6FF",
+      "title": "Calcolatore commissioni ristorante",
+      "description": "Inserisci i coperti mensili e la commissione media a coperto: scopri quanto spendi in 1 e 3 anni sui portali esterni rispetto alla prenotazione diretta dal tuo sito."
+    },
+    {
+      "file": "calcolatore-abbonamenti-risparmio.html",
+      "niche": "risparmio-diritti",
+      "badge": "Casa e Diritti",
+      "color": "#166534",
+      "bg": "#F0FDF4",
+      "title": "Calcolatore abbonamenti mensili e risparmio",
+      "description": "Somma i tuoi abbonamenti ricorrenti (TV, palestra, telefonia, app), seleziona quelli che usi poco e vedi subito il risparmio annuo e in 3 anni."
+    },
+    {
+      "file": "calcolatore-roaming-esim.html",
+      "niche": "viaggi-esim-assicurazioni",
+      "badge": "Viaggi e eSIM",
+      "color": "#9A3412",
+      "bg": "#FFF7ED",
+      "title": "Calcolatore roaming extra-UE vs eSIM",
+      "description": "Confronta il costo del roaming extra-UE del tuo operatore italiano con una eSIM dati da viaggio in base ai giorni di permanenza e ai GB stimati."
+    }
+  ]
+}

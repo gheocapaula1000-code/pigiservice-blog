@@ -1,0 +1,16 @@
+[
+  {
+    "id": "q-1",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Devo rifare tutto il sito del ristorante per togliere Quandoo?",
+    "answer": "No. Nella maggior parte dei casi basta rimuovere il vecchio pulsante o widget Quandoo, collegare un modulo di prenotazione diretta leggero e aggiornare il link sulla scheda Google Business Profile."
+  },
+  {
+    "id": "q-2",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Con la prenotazione diretta dal sito si pagano commissioni per ogni coperto?",
+    "answer": "No: la richiesta arriva direttamente dal sito del tuo locale al tuo indirizzo email o gestionale, senza commissioni a coperto per intermediari."
+  }
+]

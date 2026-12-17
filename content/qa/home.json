@@ -1,0 +1,23 @@
+[
+  {
+    "id": "home-1",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Come posso fare una domanda su un argomento del blog?",
+    "answer": "Compila il modulo «Fai una domanda o lascia un commento» presente in questa pagina o sotto ogni articolo, oppure scrivi a info@pigiservice.com. Raccogliamo i dubbi più utili e pubblichiamo risposte chiare e verificate direttamente nelle guide."
+  },
+  {
+    "id": "home-2",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Le guide hanno un costo o richiedono un'iscrizione?",
+    "answer": "No, tutte le guide sono gratuite, accessibili senza registrazione e basate su fonti ufficiali (Google, ARERA, AGCOM, IVASS, MIMIT e Unità di Crisi della Farnesina)."
+  },
+  {
+    "id": "home-3",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Posso chiedere una verifica tecnica sul mio sito o sul mio locale?",
+    "answer": "Sì: per siti lenti, accessibilità web, passaggio post-Quandoo o scheda Google Maps puoi richiedere un'analisi preliminare gratuita per iscritto su onequix.com, senza dover fornire subito gli accessi al sito."
+  }
+]

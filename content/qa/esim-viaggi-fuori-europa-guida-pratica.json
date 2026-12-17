@@ -1,0 +1,16 @@
+[
+  {
+    "id": "es-1",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Se uso una eSIM dati all'estero perdo il mio numero WhatsApp?",
+    "answer": "No: WhatsApp resta collegato al tuo numero italiano anche quando navighi usando i dati mobili di una eSIM da viaggio."
+  },
+  {
+    "id": "es-2",
+    "origin": "Domanda frequente della redazione",
+    "date": "2026-12-17",
+    "question": "Quando conviene installare la eSIM da viaggio?",
+    "answer": "Conviene installarla a casa sotto Wi-Fi il giorno prima della partenza, lasciando però il roaming dati della eSIM spento fino all'atterraggio (e spegnendo il roaming dati della SIM italiana prima di partire)."
+  }
+]
