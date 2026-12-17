@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calcolatore abbonamenti mensili | Scopri quanto risparmi in un anno</title>
+  <meta name="description" content="Inserisci i tuoi abbonamenti mensili tra TV, palestra, telefonia e app: scopri subito quanto spendi all'anno e quanto risparmi in 1 e 3 anni tagliando quelli che usi poco.">
+  <link rel="canonical" href="https://gheocapaula1000-code.github.io/pigiservice-blog/tools/calcolatore-abbonamenti-risparmio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Calcolatore abbonamenti mensili | Quanto risparmi tagliandoli">
+  <meta property="og:description" content="Somma i tuoi abbonamenti ricorrenti, spunta quelli da tagliare e vedi subito il risparmio annuo e in 3 anni.">
+  <meta property="og:url" content="https://gheocapaula1000-code.github.io/pigiservice-blog/tools/calcolatore-abbonamenti-risparmio.html">
+  <meta name="theme-color" content="#0F5C4D">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Calcolatore abbonamenti mensili e risparmio",
+    "description": "Strumento gratuito per sommare gli abbonamenti mensili ricorrenti e calcolare il risparmio annuo e triennale tagliando i servizi superflui.",
+    "url": "https://gheocapaula1000-code.github.io/pigiservice-blog/tools/calcolatore-abbonamenti-risparmio.html",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Tutti i browser web",
+    "inLanguage": "it",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pi.Gi Service",
+      "url": "https://wyloni.com/"
+    }
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      background: #FAF8F3;
+      color: #1C1917;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: #0F5C4D; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+      outline: 3px solid #D97706;
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: #FFFFFF;
+      color: #0A3F35;
+      padding: 12px 16px;
+      font-weight: 700;
+      border-radius: 10px;
+      z-index: 100;
+    }
+    .skip:focus { left: 12px; top: 12px; }
+    .wrap {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding-left: max(16px, env(safe-area-inset-left));
+      padding-right: max(16px, env(safe-area-inset-right));
+    }
+    .nw { white-space: nowrap; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 248, 243, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #E7E2D8;
+      padding-top: env(safe-area-inset-top);
+    }
+    .hd {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #0A3F35;
+      font-weight: 800;
+      font-size: 1.12rem;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #0F5C4D;
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+      font-weight: 800;
+      flex: none;
+    }
+    .hd-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: #E3EFEA;
+      color: #0A3F35;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .hd-link:hover { background: #CDE3DA; }
+
+    main { padding-top: 28px; padding-bottom: 56px; }
+    .hero { margin-bottom: 26px; }
+    .eyebrow {
+      display: inline-block;
+      background: #E3EFEA;
+      color: #0A3F35;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1, h2, h3 {
+      margin: 0;
+      color: #0A3F35;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+    h1 { font-size: clamp(1.72rem, 4.6vw, 2.45rem); margin-bottom: 12px; }
+    h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); margin-bottom: 10px; }
+    h3 { font-size: 1.06rem; margin-bottom: 6px; }
+    .lead {
+      margin: 0;
+      color: #44403C;
+      font-size: 1.03rem;
+      max-width: 68ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (min-width: 880px) {
+      .grid { grid-template-columns: 1.15fr 0.85fr; gap: 24px; }
+    }
+
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E7E2D8;
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(28, 25, 23, 0.03);
+    }
+    @media (min-width: 640px) {
+      .card { padding: 24px; }
+    }
+
+    .list-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .list-head p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #57534E;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .btn-mini {
+      appearance: none;
+      background: #FAF8F3;
+      border: 1px solid #D6D0C4;
+      color: #292524;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 11px;
+      min-height: 36px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .btn-mini:hover { background: #E3EFEA; border-color: #0F5C4D; color: #0A3F35; }
+
+    .sub-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .sub-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 10px 12px;
+      align-items: center;
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid #E7E2D8;
+      background: #FAF8F3;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .sub-item.tagliato {
+      background: #E3EFEA;
+      border-color: #0F5C4D;
+    }
+    .sub-check {
+      width: 22px;
+      height: 22px;
+      accent-color: #0F5C4D;
+      cursor: pointer;
+      margin: 0;
+    }
+    .sub-main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-width: 0;
+    }
+    .sub-info {
+      min-width: 140px;
+      flex: 1 1 160px;
+    }
+    .sub-name {
+      display: block;
+      font-weight: 700;
+      color: #1C1917;
+      font-size: 0.96rem;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+    .sub-cat {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: #57534E;
+      margin-top: 2px;
+    }
+    .sub-item.tagliato .sub-cat { color: #0A3F35; font-weight: 600; }
+    .sub-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: none;
+    }
+    .price-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #FFFFFF;
+      border: 1px solid #D6D0C4;
+      border-radius: 10px;
+      padding: 4px 8px;
+    }
+    .price-input {
+      width: 72px;
+      border: 0;
+      background: transparent;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #1C1917;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      min-height: 34px;
+    }
+    .price-input:focus { outline: none; }
+    .price-wrap:focus-within {
+      border-color: #0F5C4D;
+      box-shadow: 0 0 0 2px rgba(15, 92, 77, 0.2);
+    }
+    .price-unit {
+      font-size: 0.82rem;
+      color: #57534E;
+      font-weight: 600;
+    }
+    .btn-del {
+      appearance: none;
+      border: 1px solid #E7E2D8;
+      background: #FFFFFF;
+      color: #57534E;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex: none;
+    }
+    .btn-del:hover { background: #FEF2F2; color: #991B1B; border-color: #FCA5A5; }
+
+    .add-form {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid #E7E2D8;
+    }
+    .add-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    @media (min-width: 540px) {
+      .add-grid { grid-template-columns: 1.4fr 1fr 0.85fr; }
+    }
+    .field-col label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #292524;
+      margin-bottom: 4px;
+    }
+    .field-col input, .field-col select {
+      width: 100%;
+      min-height: 44px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid #D6D0C4;
+      background: #FAF8F3;
+      color: #1C1917;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    .field-col input:focus, .field-col select:focus {
+      background: #FFFFFF;
+      border-color: #0F5C4D;
+    }
+    .btn-add {
+      margin-top: 12px;
+      appearance: none;
+      width: 100%;
+      min-height: 46px;
+      border-radius: 12px;
+      border: 0;
+      background: #0F5C4D;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-add:hover { background: #0A3F35; }
+    .form-msg {
+      margin: 8px 0 0;
+      font-size: 0.86rem;
+      color: #991B1B;
+      min-height: 1.2em;
+    }
+
+    .result-card {
+      border: 2px solid #0F5C4D;
+    }
+    .res-eyebrow {
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0F5C4D;
+      margin: 0 0 6px;
+    }
+    .big-save {
+      font-size: clamp(2rem, 6vw, 2.7rem);
+      font-weight: 800;
+      color: #0A3F35;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      margin: 0 0 4px;
+    }
+    .big-sub {
+      margin: 0 0 18px;
+      color: #44403C;
+      font-size: 0.94rem;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .metric {
+      background: #FAF8F3;
+      border: 1px solid #E7E2D8;
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .metric-label {
+      display: block;
+      font-size: 0.8rem;
+      color: #57534E;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .metric-val {
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #1C1917;
+      font-variant-numeric: tabular-nums;
+    }
+    .metric.highlight {
+      background: #E3EFEA;
+      border-color: #B7D7CA;
+    }
+    .metric.highlight .metric-label,
+    .metric.highlight .metric-val { color: #0A3F35; }
+
+    .bar-box {
+      background: #FAF8F3;
+      border: 1px solid #E7E2D8;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+    }
+    .bar-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #1C1917;
+    }
+    .bar-track {
+      height: 12px;
+      border-radius: 999px;
+      background: #E7E2D8;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: #0F5C4D;
+      transition: width 0.2s ease;
+    }
+
+    .cta-stack {
+      display: grid;
+      gap: 12px;
+    }
+    .cta-item {
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .cta-primary {
+      background: #0A3F35;
+      color: #FFFFFF;
+    }
+    .cta-primary h3 { color: #FFFFFF; }
+    .cta-primary p { margin: 0 0 12px; font-size: 0.92rem; color: #E3EFEA; }
+    .cta-secondary {
+      background: #FAF8F3;
+      border: 1px solid #D6D0C4;
+      color: #1C1917;
+    }
+    .cta-secondary p { margin: 0 0 12px; font-size: 0.92rem; color: #44403C; }
+    .btn-cta-light, .btn-cta-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.96rem;
+      text-decoration: none;
+      text-align: center;
+      line-height: 1.25;
+    }
+    .btn-cta-light { background: #FFFFFF; color: #0A3F35; }
+    .btn-cta-light:hover { background: #E3EFEA; }
+    .btn-cta-dark { background: #0F5C4D; color: #FFFFFF; }
+    .btn-cta-dark:hover { background: #0A3F35; }
+
+    .faq-sec { margin-top: 36px; }
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    details {
+      background: #FFFFFF;
+      border: 1px solid #E7E2D8;
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    summary {
+      font-weight: 700;
+      color: #0A3F35;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-size: 1.35rem;
+      line-height: 1;
+      color: #0F5C4D;
+      flex: none;
+    }
+    details[open] summary::after { content: "−"; }
+    details p {
+      margin: 10px 0 0;
+      color: #44403C;
+      font-size: 0.96rem;
+    }
+
+    footer {
+      border-top: 1px solid #E7E2D8;
+      background: #F4F0E8;
+      padding: 28px 0 calc(28px + env(safe-area-inset-bottom));
+      text-align: center;
+      color: #44403C;
+      font-size: 0.92rem;
+    }
+    .foot-brand {
+      margin: 0 0 6px;
+      font-weight: 800;
+      color: #0A3F35;
+    }
+    .foot-meta {
+      margin: 0 0 12px;
+      line-height: 1.7;
+    }
+    .legal {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+    .legal a {
+      color: #0F5C4D;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al calcolatore</a>
+
+  <header>
+    <div class="wrap hd">
+      <a class="brand" href="https://wyloni.com/">
+        <span class="brand-mark" aria-hidden="true">PG</span>
+        <span>Pi.Gi · Strumenti</span>
+      </a>
+      <a class="hd-link" href="https://wyloni.com/">Scopri Wyloni</a>
+    </div>
+  </header>
+
+  <main id="contenuto" class="wrap">
+    <section class="hero">
+      <span class="eyebrow">Strumento gratuito per la famiglia</span>
+      <h1>Quanto spendi ogni anno in abbonamenti mensili?</h1>
+      <p class="lead">Controlla le spese ricorrenti qui sotto, modifica gli importi o aggiungi i tuoi abbonamenti. Spunta quelli che vuoi tagliare per vedere subito il risparmio in un anno e in tre anni.</p>
+    </section>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="titolo-elenco">
+        <div class="list-head">
+          <h2 id="titolo-elenco">I tuoi abbonamenti mensili</h2>
+          <p>Spunta le voci da tagliare</p>
+        </div>
+
+        <div class="toolbar">
+          <button type="button" id="btn-all" class="btn-mini">Seleziona tutti</button>
+          <button type="button" id="btn-none" class="btn-mini">Deseleziona tutti</button>
+          <button type="button" id="btn-reset" class="btn-mini">Ripristina esempio</button>
+        </div>
+
+        <ul id="sub-list" class="sub-list" aria-label="Elenco abbonamenti ricorrenti"></ul>
+
+        <form id="add-form" class="add-form" novalidate>
+          <h3>Aggiungi un altro abbonamento</h3>
+          <div class="add-grid">
+            <div class="field-col">
+              <label for="new-name">Nome servizio</label>
+              <input id="new-name" type="text" placeholder="Es. Piattaforma sport" maxlength="60" required>
+            </div>
+            <div class="field-col">
+              <label for="new-cat">Categoria</label>
+              <select id="new-cat">
+                <option value="Intrattenimento">Intrattenimento</option>
+                <option value="Sport e salute">Sport e salute</option>
+                <option value="Telefonia e casa">Telefonia e casa</option>
+                <option value="App e servizi">App e servizi</option>
+                <option value="Altro">Altro</option>
+              </select>
+            </div>
+            <div class="field-col">
+              <label for="new-price">Costo (€ / mese)</label>
+              <input id="new-price" type="number" inputmode="decimal" min="0.10" max="5000" step="0.01" placeholder="9,99" required>
+            </div>
+          </div>
+          <button type="submit" class="btn-add">Aggiungi all'elenco</button>
+          <p id="form-msg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="card result-card" aria-labelledby="titolo-risultato" aria-live="polite">
+        <h2 id="titolo-risultato" class="res-eyebrow">Risparmio annuo stimato</h2>
+        <p class="big-save" id="out-save-year">0 €</p>
+        <p class="big-sub" id="out-summary">Seleziona almeno un abbonamento da tagliare</p>
+
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-label">Spesa attuale / mese</span>
+            <span class="metric-val" id="out-tot-month">0 €</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Spesa attuale / anno</span>
+            <span class="metric-val" id="out-tot-year">0 €</span>
+          </div>
+          <div class="metric highlight">
+            <span class="metric-label">Risparmio in 3 anni</span>
+            <span class="metric-val" id="out-save-3y">0 €</span>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Nuova spesa / mese</span>
+            <span class="metric-val" id="out-new-month">0 €</span>
+          </div>
+        </div>
+
+        <div class="bar-box">
+          <div class="bar-meta">
+            <span>Quota che tagli sul totale</span>
+            <span id="out-pct">0%</span>
+          </div>
+          <div class="bar-track" aria-hidden="true">
+            <div class="bar-fill" id="out-bar" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="cta-stack">
+          <div class="cta-item cta-primary">
+            <h3>Tieni sotto controllo bollette, contratti e scadenze</h3>
+            <p>Con Wyloni raccogli bollette, contratti e scadenze di famiglia in un unico posto. Prova gratis 14 giorni senza carta di credito né dati bancari, poi 2,99 €/mese o 24,90 €/anno.</p>
+            <a class="btn-cta-light" href="https://wyloni.com/">Prova Wyloni gratis 14 giorni</a>
+          </div>
+          <div class="cta-item cta-secondary">
+            <h3>Verifica anche i bonus e gli aiuti a cui hai diritto</h3>
+            <p>Oltre a tagliare le spese superflue, con DirittiOk controlli gli aiuti pubblici in Italia come Assegno Unico, ADI, bonus sociali e stima ISEE.</p>
+            <a class="btn-cta-dark" href="https://dirittiok.com/">Scopri gli aiuti su DirittiOk</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="faq-sec" aria-labelledby="titolo-faq">
+      <h2 id="titolo-faq">Domande frequenti</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Perché conviene sommare gli abbonamenti su base annua e triennale?</summary>
+          <p>Un addebito di 9,99 € al mese sembra piccolo, ma in un anno pesa quasi 120 € e in tre anni 360 €. Sommare tutti i rinnovi automatici rende subito visibile quanto puoi recuperare nel bilancio familiare.</p>
+        </details>
+        <details>
+          <summary>Posso inserire anche abbonamenti pagati ogni anno o ogni bimestre?</summary>
+          <p>Sì: basta dividere l'importo annuale per 12 (o quello bimestrale per 2) e inserirlo nel campo del costo mensile. Il totale annuo e il risparmio su 3 anni saranno subito allineati.</p>
+        </details>
+        <details>
+          <summary>Come evito di dimenticare una disdetta prima del rinnovo automatico?</summary>
+          <p>Segna sempre la data di rinnovo almeno 7 giorni prima e tieni ricevute e contratti nello stesso archivio. Wyloni è pensato proprio per raccogliere contratti, bollette e scadenze di famiglia senza perdere le date importanti.</p>
+        </details>
+        <details>
+          <summary>I miei importi vengono salvati online?</summary>
+          <p>No. Tutti i calcoli funzionano solo sul tuo dispositivo: nessun dato viene salvato o inviato a server esterni.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="foot-brand">Pi.Gi Service · Strumenti gratuiti</p>
+      <p class="foot-meta">
+        <span class="nw">P.IVA&nbsp;05770260288</span> · <span class="nw">Padova</span> · <a class="nw" href="mailto:info@pigiservice.com">info@pigiservice.com</a>
+      </p>
+      <nav class="legal" aria-label="Informazioni legali">
+        <a href="https://wyloni.com/privacy">Informativa Privacy</a>
+        <a href="https://wyloni.com/cookies">Cookie</a>
+        <a href="https://wyloni.com/note-legali">Note legali</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const ESEMPIO = [
+        { id: 1, name: "Piattaforma video e serie TV", cat: "Intrattenimento", price: 13.99, cut: true },
+        { id: 2, name: "Musica in abbonamento", cat: "Intrattenimento", price: 10.99, cut: false },
+        { id: 3, name: "Palestra o centro sportivo", cat: "Sport e salute", price: 45.00, cut: true },
+        { id: 4, name: "Fibra casa e telefonia mobile", cat: "Telefonia e casa", price: 34.90, cut: false },
+        { id: 5, name: "Spazio archiviazione e app", cat: "App e servizi", price: 9.99, cut: true },
+        { id: 6, name: "Abbonamento consegne rapide", cat: "App e servizi", price: 4.99, cut: false }
+      ];
+
+      let nextId = 100;
+      let items = ESEMPIO.map(function (x) { return Object.assign({}, x); });
+
+      const listEl = document.getElementById("sub-list");
+      const outSaveYear = document.getElementById("out-save-year");
+      const outSummary = document.getElementById("out-summary");
+      const outTotMonth = document.getElementById("out-tot-month");
+      const outTotYear = document.getElementById("out-tot-year");
+      const outSave3y = document.getElementById("out-save-3y");
+      const outNewMonth = document.getElementById("out-new-month");
+      const outPct = document.getElementById("out-pct");
+      const outBar = document.getElementById("out-bar");
+
+      const formEl = document.getElementById("add-form");
+      const newNameEl = document.getElementById("new-name");
+      const newCatEl = document.getElementById("new-cat");
+      const newPriceEl = document.getElementById("new-price");
+      const formMsgEl = document.getElementById("form-msg");
+
+      const fmtEuro = new Intl.NumberFormat("it-IT", {
+        style: "currency",
+        currency: "EUR",
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+      const fmtEuroRound = new Intl.NumberFormat("it-IT", {
+        style: "currency",
+        currency: "EUR",
+        maximumFractionDigits: 0
+      });
+
+      function aggiornaRisultati() {
+        let totMese = 0;
+        let taglioMese = 0;
+        let countTagli = 0;
+
+        items.forEach(function (item) {
+          const p = Number.isFinite(item.price) && item.price > 0 ? item.price : 0;
+          totMese += p;
+          if (item.cut) {
+            taglioMese += p;
+            countTagli += 1;
+          }
+        });
+
+        const totAnno = totMese * 12;
+        const rispAnno = taglioMese * 12;
+        const risp3Anni = rispAnno * 3;
+        const nuovaMese = Math.max(0, totMese - taglioMese);
+        const pct = totMese > 0 ? Math.round((taglioMese / totMese) * 100) : 0;
+
+        outSaveYear.textContent = fmtEuroRound.format(rispAnno);
+        outTotMonth.textContent = fmtEuro.format(totMese);
+        outTotYear.textContent = fmtEuroRound.format(totAnno);
+        outSave3y.textContent = fmtEuroRound.format(risp3Anni);
+        outNewMonth.textContent = fmtEuro.format(nuovaMese);
+        outPct.textContent = pct + "%";
+        outBar.style.width = pct + "%";
+
+        if (countTagli === 0) {
+          outSummary.textContent = "Spunta almeno un abbonamento per calcolare il risparmio.";
+        } else {
+          const voceTxt = countTagli === 1 ? "1 abbonamento selezionato" : countTagli + " abbonamenti selezionati";
+          outSummary.textContent = voceTxt + " · risparmi " + fmtEuro.format(taglioMese) + " ogni mese";
+        }
+      }
+
+      function renderLista() {
+        listEl.innerHTML = "";
+        items.forEach(function (item) {
+          const li = document.createElement("li");
+          li.className = "sub-item" + (item.cut ? " tagliato" : "");
+
+          const chkId = "chk-" + item.id;
+          const prcId = "prc-" + item.id;
+
+          const chk = document.createElement("input");
+          chk.type = "checkbox";
+          chk.className = "sub-check";
+          chk.id = chkId;
+          chk.checked = item.cut;
+          chk.setAttribute("aria-label", "Taglia " + item.name);
+          chk.addEventListener("change", function () {
+            item.cut = chk.checked;
+            li.classList.toggle("tagliato", item.cut);
+            catSpan.textContent = item.cut ? item.cat + " · Da tagliare" : item.cat;
+            aggiornaRisultati();
+          });
+
+          const mainDiv = document.createElement("div");
+          mainDiv.className = "sub-main";
+
+          const infoDiv = document.createElement("div");
+          infoDiv.className = "sub-info";
+
+          const lbl = document.createElement("label");
+          lbl.className = "sub-name";
+          lbl.setAttribute("for", chkId);
+          lbl.textContent = item.name;
+
+          const catSpan = document.createElement("span");
+          catSpan.className = "sub-cat";
+          catSpan.textContent = item.cut ? item.cat + " · Da tagliare" : item.cat;
+
+          infoDiv.appendChild(lbl);
+          infoDiv.appendChild(catSpan);
+
+          const ctrlDiv = document.createElement("div");
+          ctrlDiv.className = "sub-controls";
+
+          const priceWrap = document.createElement("div");
+          priceWrap.className = "price-wrap";
+
+          const prc = document.createElement("input");
+          prc.type = "number";
+          prc.inputMode = "decimal";
+          prc.className = "price-input";
+          prc.id = prcId;
+          prc.min = "0";
+          prc.max = "5000";
+          prc.step = "0.01";
+          prc.value = item.price.toFixed(2);
+          prc.setAttribute("aria-label", "Importo mensile per " + item.name);
+          prc.addEventListener("input", function () {
+            const v = parseFloat(String(prc.value).replace(",", "."));
+            item.price = Number.isFinite(v) && v >= 0 ? Math.min(5000, v) : 0;
+            aggiornaRisultati();
+          });
+
+          const unit = document.createElement("span");
+          unit.className = "price-unit";
+          unit.textContent = "€/mese";
+
+          priceWrap.appendChild(prc);
+          priceWrap.appendChild(unit);
+
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.className = "btn-del";
+          delBtn.textContent = "×";
+          delBtn.setAttribute("aria-label", "Rimuovi " + item.name);
+          delBtn.addEventListener("click", function () {
+            items = items.filter(function (x) { return x.id !== item.id; });
+            renderLista();
+            aggiornaRisultati();
+          });
+
+          ctrlDiv.appendChild(priceWrap);
+          ctrlDiv.appendChild(delBtn);
+
+          mainDiv.appendChild(infoDiv);
+          mainDiv.appendChild(ctrlDiv);
+
+          li.appendChild(chk);
+          li.appendChild(mainDiv);
+          listEl.appendChild(li);
+        });
+      }
+
+      document.getElementById("btn-all").addEventListener("click", function () {
+        items.forEach(function (x) { x.cut = true; });
+        renderLista();
+        aggiornaRisultati();
+      });
+
+      document.getElementById("btn-none").addEventListener("click", function () {
+        items.forEach(function (x) { x.cut = false; });
+        renderLista();
+        aggiornaRisultati();
+      });
+
+      document.getElementById("btn-reset").addEventListener("click", function () {
+        items = ESEMPIO.map(function (x) { return Object.assign({}, x); });
+        renderLista();
+        aggiornaRisultati();
+      });
+
+      formEl.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        const nome = newNameEl.value.trim();
+        const cat = newCatEl.value;
+        const prezzo = parseFloat(String(newPriceEl.value).replace(",", "."));
+        if (!nome) {
+          formMsgEl.textContent = "Inserisci il nome dell'abbonamento.";
+          newNameEl.focus();
+          return;
+        }
+        if (!Number.isFinite(prezzo) || prezzo <= 0) {
+          formMsgEl.textContent = "Inserisci un importo mensile maggiore di zero.";
+          newPriceEl.focus();
+          return;
+        }
+        formMsgEl.textContent = "";
+        nextId += 1;
+        items.push({ id: nextId, name: nome, cat: cat, price: Math.min(5000, prezzo), cut: true });
+        newNameEl.value = "";
+        newPriceEl.value = "";
+        renderLista();
+        aggiornaRisultati();
+      });
+
+      renderLista();
+      aggiornaRisultati();
+    })();
+  </script>
+</body>
+</html>

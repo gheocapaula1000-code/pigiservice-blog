@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+  <title>Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti · Guide Pi.Gi Service</title>
+  <meta name="description" content="Come leggere i Core Web Vitals su Google PageSpeed Insights (LCP, INP e CLS) e individuare in pochi minuti cosa rallenta un sito aziendale o un e-commerce da telefono.">
+  <link rel="canonical" href="https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/sito-lento-smartphone-google-pagespeed/">
+  <link rel="icon" type="image/svg+xml" href="/pigiservice-blog/assets/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Guide Pi.Gi Service" href="/pigiservice-blog/feed.xml">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Guide Pi.Gi Service">
+  <meta property="og:title" content="Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti · Guide Pi.Gi Service">
+  <meta property="og:description" content="Come leggere i Core Web Vitals su Google PageSpeed Insights (LCP, INP e CLS) e individuare in pochi minuti cosa rallenta un sito aziendale o un e-commerce da telefono.">
+  <meta property="og:url" content="https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/sito-lento-smartphone-google-pagespeed/">
+  <meta property="og:image" content="https://gheocapaula1000-code.github.io/pigiservice-blog/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti · Guide Pi.Gi Service">
+  <meta name="twitter:description" content="Come leggere i Core Web Vitals su Google PageSpeed Insights (LCP, INP e CLS) e individuare in pochi minuti cosa rallenta un sito aziendale o un e-commerce da telefono.">
+  <meta name="twitter:image" content="https://gheocapaula1000-code.github.io/pigiservice-blog/assets/og-image.png">
+  <link rel="stylesheet" href="/pigiservice-blog/assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti", "description": "Come leggere i Core Web Vitals su Google PageSpeed Insights (LCP, INP e CLS) e individuare in pochi minuti cosa rallenta un sito aziendale o un e-commerce da telefono.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "it-IT", "mainEntityOfPage": "https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/sito-lento-smartphone-google-pagespeed/", "image": "https://gheocapaula1000-code.github.io/pigiservice-blog/assets/og-image.png", "author": {"@type": "Organization", "name": "Pi.Gi Service"}, "publisher": {"@type": "Organization", "name": "Pi.Gi Service"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gheocapaula1000-code.github.io/pigiservice-blog/"}, {"@type": "ListItem", "position": 2, "name": "PMI, Partite IVA e Ristoranti", "item": "https://gheocapaula1000-code.github.io/pigiservice-blog/pmi-ristoranti/"}, {"@type": "ListItem", "position": 3, "name": "Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti", "item": "https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/sito-lento-smartphone-google-pagespeed/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Perché su computer il sito sembra veloce ma su PageSpeed Mobile il punteggio è basso?", "acceptedAnswer": {"@type": "Answer", "text": "Google PageSpeed testa la versione mobile simulando uno smartphone di fascia media su rete 4G. Immagini troppo pesanti, font esterni e script che bloccano il rendering pesano molto di più su telefono che su un PC collegato in fibra."}}, {"@type": "Question", "name": "Quali sono i valori considerati buoni per i Core Web Vitals?", "acceptedAnswer": {"@type": "Answer", "text": "Secondo web.dev di Google, le soglie consigliate al 75° percentile sono: LCP entro 2,5 secondi, INP pari o inferiore a 200 millisecondi e CLS pari o inferiore a 0,1."}}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto principale</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/pigiservice-blog/">
+        <img class="brand-mark" src="/pigiservice-blog/assets/favicon.svg" alt="" width="30" height="30">
+        <span>Guide Pi.Gi Service</span>
+      </a>
+      <nav class="main-nav" aria-label="Sezioni del blog">
+        <a href="/pigiservice-blog/">Home</a>
+        <a href="/pigiservice-blog/pmi-ristoranti/" aria-current="page">PMI e Ristoranti</a>
+        <a href="/pigiservice-blog/risparmio-diritti/">Casa e Diritti</a>
+        <a href="/pigiservice-blog/viaggi-esim-assicurazioni/">Viaggi e eSIM</a>
+        <a href="/pigiservice-blog/#strumenti">Strumenti gratuiti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenuto">
+<article>
+  <header class="hero">
+    <div class="wrap article-shell">
+      <nav class="breadcrumb" aria-label="Percorso">
+        <a href="/pigiservice-blog/">Home</a> <span>/</span> <a href="/pigiservice-blog/pmi-ristoranti/">PMI e Ristoranti</a> <span>/</span> <span>Guida</span>
+      </nav>
+      <span class="badge" style="color:#0F4C81;background:#EFF6FF;margin-bottom:0.8rem;">PMI, Partite IVA e Ristoranti</span>
+      <h1>Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti</h1>
+      <p class="hero-lead">Come leggere i Core Web Vitals su Google PageSpeed Insights (LCP, INP e CLS) e individuare in pochi minuti cosa rallenta un sito aziendale o un e-commerce da telefono.</p>
+      <div class="article-meta">
+        <span>Aggiornato il 17 dicembre 2026</span>
+        <span>·</span>
+        <span>Tempo di lettura: 6 min</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="prose">
+      <p>Quando un potenziale cliente apre il sito di un&#x27;azienda o di un e-commerce dal telefono, spesso si trova su rete mobile e ha pochissima pazienza. Se la schermata resta bianca per diversi secondi, o se i pulsanti si spostano proprio mentre prova a toccarli, chiude la scheda e passa al risultato successivo.</p>
+<p>Per capire se il tuo sito ha davvero un problema di velocità non serve andare a sensazione: esiste uno strumento gratuito ufficiale, <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer">Google PageSpeed Insights</a>, documentato su <a href="https://developers.google.com/speed/docs/insights/v5/about?hl=it" target="_blank" rel="noopener noreferrer">Google for Developers</a>.</p>
+<h2>Le tre metriche ufficiali da guardare per prime (Core Web Vitals)</h2>
+<p>Secondo la documentazione ufficiale di Google su <a href="https://web.dev/articles/vitals?hl=it" target="_blank" rel="noopener noreferrer">web.dev — Web Vitals</a>, i tre indicatori principali dell&#x27;esperienza reale di chi visita una pagina sono i <strong>Core Web Vitals</strong>. Google valuta la pagina superata quando raggiunge le soglie consigliate almeno al <strong>75° percentile</strong> dei caricamenti, separati tra dispositivi mobili e computer fissi:</p>
+<ul>
+<li><strong>LCP (Largest Contentful Paint) ≤ 2,5 secondi:</strong> misura quanto tempo serve perché compaia il contenuto principale visibile sullo schermo (di solito l&#x27;immagine di apertura o il titolo principale). Oltre i 2,5 secondi la pagina inizia a sembrare lenta.</li>
+<li><strong>INP (Interaction to Next Paint) ≤ 200 millisecondi:</strong> misura quanto rapidamente la pagina risponde quando l&#x27;utente tocca un pulsante, apre un menu o compila un campo. Un valore alto dà la sensazione di un sito &quot;bloccato&quot;.</li>
+<li><strong>CLS (Cumulative Layout Shift) ≤ 0,1:</strong> misura la stabilità visiva. Se immagini, banner o font caricano in ritardo e fanno saltare il testo verso il basso, l&#x27;utente rischia di cliccare l&#x27;elemento sbagliato.</li>
+</ul>
+<h2>Come fare il test in 2 minuti senza competenze tecniche</h2>
+<ol>
+<li>Apri <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer">pagespeed.web.dev</a> e incolla l&#x27;indirizzo della tua homepage (e di una pagina prodotto o servizio).</li>
+<li>Guarda prima la scheda <strong>Dispositivi mobili</strong>: è lì che si concentrano quasi sempre i colli di bottiglia più gravi.</li>
+<li>Controlla sia i dati degli utenti reali (se presenti) sia la diagnosi tecnica in basso: PageSpeed elenca esattamente quali immagini, script o font stanno rallentando il caricamento.</li>
+</ol>
+<h2>I 5 colli di bottiglia più frequenti nei siti delle PMI</h2>
+<p>Nella pratica quotidiana, gran parte dei ritardi su smartphone dipende da cinque cause ricorrenti:</p>
+<ul>
+<li><strong>Immagini caricate a piena risoluzione:</strong> foto da 2 o 3 MB servite così come escono dalla fotocamera invece di essere compresse in formati moderni (WebP o AVIF) e ridimensionate per lo schermo del telefono.</li>
+<li><strong>Troppi script esterni caricati subito:</strong> chat, tracciamenti, widget social e librerie che bloccano la visualizzazione del contenuto principale.</li>
+<li><strong>Font esterni non ottimizzati:</strong> caratteri scaricati da server esterni senza precaricamento, che ritardano la comparsa dei titoli o fanno saltare il layout.</li>
+<li><strong>Cache del browser e compressione mancanti:</strong> il server invia ogni volta gli stessi file pesanti senza compressione gzip o Brotli.</li>
+<li><strong>Tema o costruttore troppo pesante:</strong> centinaia di kilobyte di CSS e JavaScript caricati anche su pagine molto semplici.</li>
+</ul>
+<h2>Perché conviene intervenire prima di spendere in pubblicità</h2>
+<p>Portare traffico a pagamento su una pagina che impiega cinque o sei secondi ad aprirsi da telefono significa sprecare una quota importante del budget prima ancora che il visitatore legga l&#x27;offerta. Sistemare il codice una volta sola migliora sia il traffico organico sia il rendimento delle visite che arrivano da Google Maps, social o campagne.</p>
+<p>Se oltre alla velocità vuoi verificare anche gli ostacoli tecnici di accessibilità nel codice, su <a href="https://onequix.com/" target="_blank" rel="noopener noreferrer">OneQuix</a> trovi sia l&#x27;intervento di velocizzazione (390 € una tantum) sia l&#x27;audit di accessibilità web (da 290 € una tantum).</p>
+<h2>Fonti ufficiali e approfondimenti</h2>
+<ul>
+<li><a href="https://web.dev/articles/vitals?hl=it" target="_blank" rel="noopener noreferrer">web.dev — Web Vitals e soglie ufficiali Core Web Vitals</a></li>
+<li><a href="https://developers.google.com/speed/docs/insights/v5/about?hl=it" target="_blank" rel="noopener noreferrer">Google for Developers — Informazioni su PageSpeed Insights</a></li>
+<li><a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer">Google PageSpeed Insights — Strumento gratuito di test</a></li>
+</ul>
+    </div>
+
+    <aside class="cta-box" aria-label="Passo successivo">
+      <h2>Vuoi velocizzare il tuo sito con report prima e dopo?</h2>
+      <p>Su OneQuix interveniamo direttamente sul codice del sito per migliorare le prestazioni da smartphone: 390 € una tantum, prezzo finale, con verifica prima e dopo su Google PageSpeed.</p>
+      <a class="btn btn-primary" href="https://onequix.com/" target="_blank" rel="noopener noreferrer">Chiedi l&#x27;analisi gratuita su OneQuix</a>
+    </aside>
+
+    <section class="qa-section" id="domande-lettori" aria-labelledby="t-qa-sito-lento-s">
+  <h2 id="t-qa-sito-lento-s">Domande e commenti dei lettori</h2>
+  <p>Le risposte qui sotto raccolgono le domande frequenti preparate dalla redazione e, mano a mano che arrivano, i dubbi reali inviati dai lettori.</p>
+  <div class="qa-list">
+<article class="qa-item">
+  <span class="qa-origin">Domanda frequente della redazione</span>
+  <p class="qa-q">Perché su computer il sito sembra veloce ma su PageSpeed Mobile il punteggio è basso?</p>
+  <p class="qa-a">Google PageSpeed testa la versione mobile simulando uno smartphone di fascia media su rete 4G. Immagini troppo pesanti, font esterni e script che bloccano il rendering pesano molto di più su telefono che su un PC collegato in fibra.</p>
+</article>
+<article class="qa-item">
+  <span class="qa-origin">Domanda frequente della redazione</span>
+  <p class="qa-q">Quali sono i valori considerati buoni per i Core Web Vitals?</p>
+  <p class="qa-a">Secondo web.dev di Google, le soglie consigliate al 75° percentile sono: LCP entro 2,5 secondi, INP pari o inferiore a 200 millisecondi e CLS pari o inferiore a 0,1.</p>
+</article>
+  </div>
+  <form class="qform js-reader-form" action="https://sendm8.com/f/9aya7g74hh" method="POST" novalidate>
+    <h3>Fai una domanda o lascia un commento</h3>
+    <p class="form-note" style="margin-top:0;margin-bottom:1rem;">Scrivici il tuo dubbio: lo leggiamo per iscritto e aggiorniamo la guida con le risposte più utili per tutti.</p>
+    <input type="hidden" name="Origine" value="Blog Pi.Gi Service">
+    <input type="hidden" name="Argomento" value="Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti">
+    <div class="hp-field" aria-hidden="true">
+      <label for="sito-lento-s-hp">Non compilare</label>
+      <input id="sito-lento-s-hp" name="website_hp" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="f-grid">
+      <div class="field">
+        <label for="sito-lento-s-nome">Nome *</label>
+        <input id="sito-lento-s-nome" name="Nome" type="text" autocomplete="name" required maxlength="80">
+        <p class="err-msg" data-err-for="sito-lento-s-nome" hidden>Inserisci il tuo nome.</p>
+      </div>
+      <div class="field">
+        <label for="sito-lento-s-email">Email (per eventuale risposta) *</label>
+        <input id="sito-lento-s-email" name="Email" type="email" autocomplete="email" required maxlength="120">
+        <p class="err-msg" data-err-for="sito-lento-s-email" hidden>Inserisci un indirizzo email valido.</p>
+      </div>
+    </div>
+    <div class="field">
+      <label for="sito-lento-s-domanda">La tua domanda o il tuo commento *</label>
+      <textarea id="sito-lento-s-domanda" name="Domanda" required minlength="10" maxlength="1500" placeholder="Scrivi qui il tuo dubbio o l'argomento che vorresti approfondire..."></textarea>
+      <p class="err-msg" data-err-for="sito-lento-s-domanda" hidden>Scrivi una domanda di almeno 10 caratteri.</p>
+    </div>
+    <label class="check-row" for="sito-lento-s-priv">
+      <input id="sito-lento-s-priv" name="Privacy" type="checkbox" required>
+      <span>Ho letto l'<a href="/pigiservice-blog/privacy-policy/">Informativa Privacy</a> e accetto che la mia domanda possa ricevere risposta scritta o essere pubblicata in forma anonima nella guida.</span>
+    </label>
+    <p class="err-msg" data-err-for="sito-lento-s-priv" hidden style="margin-bottom:0.8rem;">Conferma di aver letto l'Informativa Privacy.</p>
+    <button type="submit" class="btn btn-primary">Invia domanda o commento</button>
+    <div class="form-status js-form-status" hidden role="status" aria-live="polite"></div>
+    <p class="form-note">Contatto solo scritto: in alternativa puoi scrivere direttamente a <a class="nw" href="mailto:info@pigiservice.com">info@pigiservice.com</a>.</p>
+  </form>
+</section>
+  </div>
+</article>
+<section class="section section-alt" aria-labelledby="t-rel">
+  <div class="wrap">
+    <h2 id="t-rel" style="margin-top:0;">Altre guide in PMI e Ristoranti</h2>
+    <div class="grid-2"><article class="card">
+  <h3><a href="/pigiservice-blog/articoli/quandoo-chiude-prenotazioni-dirette-ristoranti/">Quandoo chiude il 31 dicembre 2026: come passare alle prenotazioni dirette senza commissioni a coperto</a></h3>
+  <p>Guida pratica per i ristoranti italiani che usavano Quandoo: cosa succede entro il 31 dicembre 2026 e come spostare le prenotazioni sul proprio sito senza pagare commissioni a coperto.</p>
+  <a class="card-link" href="/pigiservice-blog/articoli/quandoo-chiude-prenotazioni-dirette-ristoranti/">Leggi anche questa guida →</a>
+</article></div>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="foot-brand">Guide Pi.Gi Service · un progetto editoriale di Pi.Gi Service</p>
+      <p class="foot-meta"><span class="nw">P.IVA&nbsp;05770260288</span> · <span class="nw">Padova</span> · <a class="nw" href="mailto:info@pigiservice.com">info@pigiservice.com</a></p>
+      <nav class="foot-links" aria-label="Collegamenti utili e legali">
+        <a href="https://pigiservice.com/" target="_blank" rel="noopener noreferrer">Catalogo Pi.Gi Service</a>
+        <a href="https://onequix.com/" target="_blank" rel="noopener noreferrer">OneQuix</a>
+        <a href="/pigiservice-blog/privacy-policy/">Informativa Privacy</a>
+        <a href="/pigiservice-blog/cookie-policy/">Cookie</a>
+        <a href="/pigiservice-blog/note-legali/">Note legali</a>
+        <a href="/pigiservice-blog/feed.xml">Feed RSS</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/pigiservice-blog/assets/app.js" defer></script>
+</body>
+</html>
