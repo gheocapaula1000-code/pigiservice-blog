@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gheocapaula1000-code.github.io/pigiservice-blog/sitemap.xml
+Sitemap: https://blog.altravi.com/sitemap.xml
