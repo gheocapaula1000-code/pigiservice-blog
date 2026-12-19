@@ -1,10 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Guide Pi.Gi Service</title>
+    <title>Altravì · Guide pratiche</title>
     <link>https://gheocapaula1000-code.github.io/pigiservice-blog/</link>
     <description>Guide indipendenti, chiare e verificate su fonti ufficiali per PMI, ristoranti, risparmio domestico, diritti dei consumatori e viaggi all&#x27;estero.</description>
     <language>it-it</language>
+    <item>
+      <title>Roaming extra-UE: costi con gli operatori italiani e quando conviene una eSIM</title>
+      <link>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/roaming-extra-ue-esim/</link>
+      <guid>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/roaming-extra-ue-esim/</guid>
+      <description>Tariffe roaming extra-UE verificate su TIM, Vodafone, WINDTRE e Iliad, differenza con le norme UE e criteri pratici per valutare una eSIM da viaggio.</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Rimborso ritardo o cancellazione treno e volo: cosa spetta davvero per legge</title>
+      <link>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/rimborso-ritardo-treno-volo/</link>
+      <guid>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/rimborso-ritardo-treno-volo/</guid>
+      <description>Scopri importi, soglie e procedure ufficiali in Italia ed Europa per ottenere rimborso o indennizzo in caso di ritardo o cancellazione di treni e voli.</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Come raccogliere più recensioni vere su Google senza violare le regole</title>
+      <link>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/recensioni-google-vere-senza-violare-regole/</link>
+      <guid>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/recensioni-google-vere-senza-violare-regole/</guid>
+      <description>Guida pratica per locali e PMI: come chiedere recensioni autentiche su Google Maps, rispondere bene e segnalare abusi senza rischiare sanzioni.</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Menu QR per ristoranti fatto bene: errori che fanno scappare i clienti da smartphone</title>
+      <link>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/menu-qr-ristoranti-errori/</link>
+      <guid>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/menu-qr-ristoranti-errori/</guid>
+      <description>Come progettare un menu QR per ristoranti veloce, leggibile su smartphone e chiaro sugli allergeni, evitando gli errori che stancano i clienti al tavolo.</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Bagaglio smarrito o danneggiato in aereo: procedura PIR e rimborso passo passo</title>
+      <link>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/bagaglio-smarrito-pir-rimborso/</link>
+      <guid>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/bagaglio-smarrito-pir-rimborso/</guid>
+      <description>Bagaglio smarrito o rotto in aereo: procedura PIR in aeroporto, termini di 7 e 21 giorni e limiti di risarcimento verificati su ENAC e norme UE.</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Come controllare gli addebiti ricorrenti sul conto e tagliare abbonamenti dimenticati</title>
+      <link>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/addebiti-ricorrenti-abbonamenti-dimenticati/</link>
+      <guid>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/addebiti-ricorrenti-abbonamenti-dimenticati/</guid>
+      <description>Guida pratica per scovare abbonamenti dimenticati, disdire su Google Play e App Store e conoscere i diritti di rimborso SEPA fino a 8 settimane o 13 mesi.</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
     <item>
       <title>Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti</title>
       <link>https://gheocapaula1000-code.github.io/pigiservice-blog/articoli/sito-lento-smartphone-google-pagespeed/</link>
