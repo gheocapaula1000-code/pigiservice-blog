@@ -80,4 +80,31 @@
         });
     });
   });
+
+  document.querySelectorAll("[data-copy-url]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var url = btn.getAttribute("data-copy-url") || window.location.href;
+      var orig = btn.textContent;
+      function done() {
+        btn.setAttribute("data-copied", "true");
+        btn.textContent = "Link copiato!";
+        setTimeout(function () {
+          btn.removeAttribute("data-copied");
+          btn.textContent = orig;
+        }, 2500);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(done);
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
 })();

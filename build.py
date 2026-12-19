@@ -13,6 +13,7 @@ import os
 import re
 import shutil
 import sys
+from urllib.parse import quote
 from urllib.parse import urlparse
 from datetime import datetime
 from pathlib import Path
@@ -44,7 +45,10 @@ def parse_frontmatter(text: str) -> tuple[dict[str, str], str]:
         if ":" not in line:
             continue
         k, v = line.split(":", 1)
-        meta[k.strip()] = v.strip()
+        val = v.strip()
+        if len(val) >= 2 and ((val[0] == '"' and val[-1] == '"') or (val[0] == "'" and val[-1] == "'")):
+            val = val[1:-1]
+        meta[k.strip()] = val
     return meta, body
 
 
@@ -162,7 +166,7 @@ def generate_og_image(site: dict[str, Any], out_path: Path) -> None:
     f_foot = load_font(22, False)
 
     draw.rounded_rectangle([72, 86, 405, 134], radius=22, fill="#EFF6FF", outline="#BFDBFE", width=2)
-    draw.text((96, 97), "GUIDE PI.GI SERVICE", fill="#0F4C81", font=f_badge)
+    draw.text((96, 97), "ALTRAVÌ · GUIDE PRATICHE", fill="#0F4C81", font=f_badge)
 
     draw.text((72, 168), "Guide pratiche su", fill="#0F172A", font=f_title)
     draw.text((72, 236), "PMI, casa e viaggi", fill="#0F4C81", font=f_title)
@@ -170,7 +174,7 @@ def generate_og_image(site: dict[str, Any], out_path: Path) -> None:
     draw.text((72, 330), "Articoli chiari, fonti ufficiali verificate", fill="#334155", font=f_sub)
     draw.text((72, 372), "e spazio per le domande dei lettori.", fill="#334155", font=f_sub)
 
-    draw.text((72, 505), "blog.pigiservice.com  ·  info@pigiservice.com", fill="#475569", font=f_foot)
+    draw.text((72, 505), "blog.altravi.com  ·  info@pigiservice.com", fill="#475569", font=f_foot)
 
     # Right card items
     cards = [
@@ -333,7 +337,8 @@ def render_page(
       <p class="foot-brand">{esc(site['site_name'])} · un progetto editoriale di {esc(site['brand'])}</p>
       <p class="foot-meta"><span class="nw">P.IVA&nbsp;{esc(site['piva'])}</span> · <span class="nw">{esc(site['city'])}</span> · <a class="nw" href="mailto:{esc(site['email'])}">{esc(site['email'])}</a></p>
       <nav class="foot-links" aria-label="Collegamenti utili e legali">
-        <a href="{esc(site['main_site_url'])}" target="_blank" rel="noopener noreferrer">Catalogo Pi.Gi Service</a>
+        <a href="https://altravi.com/" target="_blank" rel="noopener noreferrer">Altravì</a>
+        <a href="https://pigiservice.com/" target="_blank" rel="noopener noreferrer">Catalogo Pi.Gi Service</a>
         <a href="https://onequix.com/" target="_blank" rel="noopener noreferrer">OneQuix</a>
         <a href="/privacy-policy/">Informativa Privacy</a>
         <a href="/cookie-policy/">Cookie</a>
@@ -710,6 +715,22 @@ def main() -> None:
   </div>
 </section>"""
 
+        art_full_url = site["base_url"].rstrip("/") + a["url_path"]
+        share_url_q = quote(art_full_url, safe="")
+        share_text_q = quote(f"{a['title']} — {art_full_url}", safe="")
+        share_title_q = quote(a["title"], safe="")
+        share_html = f'''<aside class="share-box" aria-label="Condividi questa guida">
+      <p class="share-box-title">Ti è stata utile? Condividi la guida o apri il confronto</p>
+      <p class="share-box-sub">Inoltrala a chi può risparmiare tempo o soldi, oppure condividila sui social per raccogliere esperienze reali.</p>
+      <div class="share-actions">
+        <a class="share-btn" href="https://wa.me/?text={share_text_q}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u={share_url_q}" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url={share_url_q}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="share-btn" href="https://x.com/intent/tweet?text={share_title_q}&amp;url={share_url_q}" target="_blank" rel="noopener noreferrer">X</a>
+        <button class="share-btn" type="button" data-copy-url="{esc(art_full_url)}">Copia link</button>
+      </div>
+    </aside>'''
+
         art_body = f"""<article>
   <header class="hero">
     <div class="wrap article-shell">
@@ -731,6 +752,8 @@ def main() -> None:
     <div class="prose">
       {a['body_html']}
     </div>
+
+    {share_html}
 
     <aside class="cta-box" aria-label="Passo successivo">
       <h2>{esc(a['cta_title'])}</h2>
