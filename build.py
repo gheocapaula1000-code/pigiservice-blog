@@ -244,7 +244,8 @@ def render_qa_and_form(
     </div>
     <label class="check-row" for="{esc(form_id_prefix)}-priv">
       <input id="{esc(form_id_prefix)}-priv" name="Privacy" type="checkbox" required>
-      <span>Ho letto l'<a href="/privacy-policy/">Informativa Privacy</a> e accetto che la mia domanda possa ricevere risposta scritta o essere pubblicata in forma anonima nella guida.</span>
+      <span>Ho letto l'<a href="/servizio-blog/">Blog per il tuo sito</a>
+        <a href="/privacy-policy/">Informativa Privacy</a> e accetto che la mia domanda possa ricevere risposta scritta o essere pubblicata in forma anonima nella guida.</span>
     </label>
     <p class="err-msg" data-err-for="{esc(form_id_prefix)}-priv" hidden style="margin-bottom:0.8rem;">Conferma di aver letto l'Informativa Privacy.</p>
     <button type="submit" class="btn btn-primary">Invia domanda o commento</button>
@@ -274,6 +275,7 @@ def render_page(
         ("/risparmio-diritti/", "Casa e Diritti"),
         ("/viaggi-esim-assicurazioni/", "Viaggi e eSIM"),
         ("/#strumenti", "Strumenti gratuiti"),
+        ("/servizio-blog/", "Blog per il tuo sito"),
     ]
     nav_html = "\n        ".join(
         f'<a href="{href}"{" aria-current=\"page\"" if nav_current == href else ""}>{esc(label)}</a>'
@@ -870,9 +872,271 @@ def main() -> None:
             ),
         )
 
+
+    # 4b. Pagina spiegazione servizio Blog per siti aziendali, e-commerce e qualsiasi sito
+    servizio_faqs = [
+        (
+            "Devo rifare il mio sito attuale per aggiungere un blog?",
+            "No. Il blog si collega al tuo sito attuale (WordPress, Shopify, Wix, siti su misura o piattaforme aziendali) oppure su un sottodominio dedicato come blog.tuosito.it, senza toccare ciò che già funziona.",
+        ),
+        (
+            "Devo scrivere io gli articoli o trovare gli argomenti?",
+            "No. Ci bastano poche informazioni sulla tua attività e sulle domande che ricevi più spesso dai clienti: pensiamo noi a piano editoriale, struttura, stesura chiara in italiano e pubblicazione.",
+        ),
+        (
+            "Garantite la prima posizione su Google?",
+            "No, e diffida da chi la promette: il posizionamento dipende dal settore, dalla concorrenza e dagli aggiornamenti dei motori di ricerca. Noi lavoriamo sugli elementi concreti che contano nel tempo: velocità, struttura tecnica pulita, testi leggibili e risposte utili alle ricerche reali.",
+        ),
+        (
+            "Va bene anche per un e-commerce o una piccola attività locale?",
+            "Sì. In un e-commerce le guide aiutano chi compra a scegliere il prodotto giusto e riducono i dubbi prima del carrello; per un'attività locale o uno studio portano visite da persone che cercano proprio quel servizio.",
+        ),
+        (
+            "Come funziona la richiesta di una proposta?",
+            "Compili il modulo qui sotto oppure scrivi a info@pigiservice.com indicando l'indirizzo del tuo sito e il tuo settore: ricevi una risposta scritta chiara e senza impegno, calibrata sulle tue esigenze.",
+        ),
+    ]
+    servizio_faq_html = "\n".join(
+        f"""      <article class="qa-item">
+        <p class="qa-q">{esc(q)}</p>
+        <p class="qa-a">{esc(a)}</p>
+      </article>"""
+        for q, a in servizio_faqs
+    )
+    servizio_json_ld = [
+        {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Blog per siti aziendali, e-commerce e qualsiasi tipo di sito",
+            "description": "Creazione e gestione editoriale di blog per siti aziendali, negozi online, studi professionali e qualsiasi sito web: articoli chiari, veloci e pronti anche per i social.",
+            "url": f"{site['base_url']}/servizio-blog/",
+            "provider": {
+                "@type": "Organization",
+                "name": site["brand"],
+                "url": site["main_site_url"],
+                "email": site["email"],
+            },
+            "areaServed": "IT",
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": q,
+                    "acceptedAnswer": {"@type": "Answer", "text": a},
+                }
+                for q, a in servizio_faqs
+            ],
+        },
+    ]
+    servizio_body = f"""<section class="hero">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Percorso"><a href="/">Home</a> <span>/</span> <span>Blog per il tuo sito</span></nav>
+    <span class="badge" style="background:#EFF6FF;color:#0F4C81;margin-bottom:0.85rem;">Servizio Blog · Altravì / {esc(site['brand'])}</span>
+    <h1>Blog per siti aziendali, e-commerce e qualsiasi tipo di sito</h1>
+    <p class="hero-lead">Un blog curato e gestito al posto tuo: porta visite da Google nel tempo, risponde alle domande dei clienti prima dell'acquisto e ti fornisce contenuti già pronti per i tuoi canali social. Zero tecnicismi, zero tempo sottratto al tuo lavoro.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#richiedi">Richiedi una proposta per il tuo sito</a>
+      <a class="btn btn-secondary" href="/">Vedi un esempio reale live &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Funziona su qualsiasi tipo di sito</h2>
+      <p>Non importa quale piattaforma usi o quanto è grande la tua attività: un blog ben impostato lavora per te ogni giorno, 24 ore su 24.</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <span class="badge" style="background:#EFF6FF;color:#0F4C81;">Aziende e attività locali</span>
+        <h3>Siti aziendali, PMI e locali</h3>
+        <p>Ristoranti, centri estetici, artigiani, officine e imprese di servizi: trasformi un sito fermo in una risorsa aggiornata che intercetta chi cerca risposte e fornitori nella tua zona.</p>
+      </article>
+      <article class="card">
+        <span class="badge" style="background:#F0FDF4;color:#166534;">Negozi online</span>
+        <h3>E-commerce e cataloghi</h3>
+        <p>Guide all'acquisto, confronti e risposte pratiche ai dubbi più frequenti dei clienti prima del carrello: più fiducia nella scelta, meno domande ripetitive e più traffico qualificato sulle schede prodotto.</p>
+      </article>
+      <article class="card">
+        <span class="badge" style="background:#FFF7ED;color:#9A3412;">Consulenza e servizi</span>
+        <h3>Studi professionali e freelance</h3>
+        <p>Articoli chiari e comprensibili su problemi concreti del tuo settore per farti conoscere da chi cerca una soluzione reale, andando oltre il solo passaparola.</p>
+      </article>
+      <article class="card">
+        <span class="badge" style="background:#F1F5F9;color:#334155;">Qualsiasi piattaforma</span>
+        <h3>Qualsiasi sito o web app</h3>
+        <p>WordPress, Shopify, Wix, siti su misura o un sottodominio dedicato come <span class="nw">blog.tuosito.it</span>: il blog si integra senza rifare il tuo sito attuale.</p>
+      </article>
+    </div>
+    <div class="section-next">
+      <a class="btn btn-secondary" href="#perche">Scopri cosa ti porta in concreto &darr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="perche">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Perché un blog gestito serve davvero al tuo sito</h2>
+      <p>Tre risultati concreti e misurabili nel lavoro di tutti i giorni, senza promesse irrealistiche.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <h3>1. Visite organiche da Google nel tempo</h3>
+        <p>A differenza di un post social che sparisce dopo poche ore, una guida chiara e ben strutturata resta trovabile su Google e continua a portare lettori interessati mese dopo mese.</p>
+      </article>
+      <article class="card">
+        <h3>2. Risponde ai dubbi prima del contatto</h3>
+        <p>Spieghi con parole semplici come lavori, cosa controllare e quali errori evitare: chi arriva a scriverti o ad acquistare ti conosce già e si fida di più.</p>
+      </article>
+      <article class="card">
+        <h3>3. Contenuti già pronti per i tuoi social</h3>
+        <p>Da ogni articolo ricavi subito testi, spunti e link utili per Facebook, Instagram e LinkedIn, così non resti mai senza idee e porti le persone direttamente sul tuo sito.</p>
+      </article>
+    </div>
+    <div class="section-next">
+      <a class="btn btn-secondary" href="#come-funziona">Vedi come funziona in 4 passaggi &darr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="come-funziona">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Come funziona in 4 passaggi semplicissimi</h2>
+      <p>Nessun pannello complicato da imparare: ti guidiamo passo dopo passo dall'idea alla pubblicazione.</p>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card">
+        <span class="step-num">1</span>
+        <h3>Ci racconti il tuo sito</h3>
+        <p>Ci mandi il link del tuo sito e ci dici quali clienti vuoi raggiungere e che domande ricevi più spesso.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-num">2</span>
+        <h3>Prepariamo struttura e temi</h3>
+        <p>Definiamo il piano degli articoli utili al tuo settore e colleghiamo il blog al tuo sito o al tuo sottodominio.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-num">3</span>
+        <h3>Scriviamo e pubblichiamo</h3>
+        <p>Pubblichiamo guide leggibili, veloci da smartphone, complete di sitemap, dati strutturati e inviti all'azione verso i tuoi servizi.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-num">4</span>
+        <h3>Condividi e raccogli contatti</h3>
+        <p>Ogni articolo include pulsanti di condivisione e spunti pronti per i tuoi social, portando lettori direttamente sulle tue pagine.</p>
+      </article>
+    </div>
+    <div class="section-next">
+      <a class="btn btn-primary" href="#richiedi">Richiedi una proposta per il tuo sito</a>
+      <a class="btn btn-secondary" href="#esempio">Guarda l'esempio live &darr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="esempio">
+  <div class="wrap">
+    <div class="service-highlight">
+      <span class="badge" style="background:#FFFFFF;color:#0F4C81;border:1px solid #BFDBFE;">Esempio reale già online</span>
+      <h2>Vuoi vedere subito com'è fatto un blog finito?</h2>
+      <p>Stai già navigando un esempio concreto: <strong>blog.altravi.com</strong> è un blog completo, veloce da telefono, organizzato per categorie, con articoli chiari, strumenti gratuiti interattivi, sitemap per Google e inviti all'azione in ogni pagina.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/">Esplora blog.altravi.com &rarr;</a>
+        <a class="btn btn-secondary" href="#richiedi">Voglio un blog così per il mio sito</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Domande frequenti</h2>
+      <p>Risposte chiare e trasparenti prima di iniziare.</p>
+    </div>
+    <div class="qa-list" style="max-width:var(--prose);">
+{servizio_faq_html}
+    </div>
+    <div class="section-next">
+      <a class="btn btn-primary" href="#richiedi">Passa al passo successivo: richiedi una proposta &darr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="richiedi">
+  <div class="wrap">
+    <div class="article-shell">
+      <div class="section-head">
+        <h2>Richiedi una proposta per il tuo sito</h2>
+        <p>Indicaci l'indirizzo del tuo sito e cosa vorresti ottenere con il blog: ti rispondiamo per iscritto in modo chiaro e senza impegno.</p>
+      </div>
+      <form class="qform js-reader-form" action="{esc(site['sendm8_action'])}" method="post" novalidate>
+        <input type="hidden" name="Pagina" value="Servizio Blog per siti">
+        <input type="hidden" name="URL_Pagina" value="{esc(site['base_url'])}/servizio-blog/">
+        <div class="hp-field" aria-hidden="true">
+          <label for="srv-hp">Lascia vuoto</label>
+          <input id="srv-hp" name="website_hp" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="f-grid">
+          <div class="field">
+            <label for="srv-nome">Nome *</label>
+            <input id="srv-nome" name="Nome" type="text" required autocomplete="name" placeholder="Es. Marco Rossi">
+            <p class="err-msg" data-err-for="srv-nome" hidden>Inserisci il tuo nome.</p>
+          </div>
+          <div class="field">
+            <label for="srv-email">Email *</label>
+            <input id="srv-email" name="Email" type="email" required autocomplete="email" placeholder="nome@tuosito.it">
+            <p class="err-msg" data-err-for="srv-email" hidden>Inserisci un indirizzo email valido.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="srv-tipo">Tipo di sito *</label>
+          <select id="srv-tipo" name="Argomento" required>
+            <option value="Blog per sito aziendale / attività locale">Sito aziendale o attività locale</option>
+            <option value="Blog per e-commerce / negozio online">E-commerce o negozio online</option>
+            <option value="Blog per studio professionale / consulente">Studio professionale o consulente</option>
+            <option value="Blog per altro tipo di sito">Altro tipo di sito</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="srv-msg">Link del tuo sito e cosa vorresti ottenere *</label>
+          <textarea id="srv-msg" name="Domanda" required placeholder="Es. www.miosito.it — vorremmo articoli pratici per attirare clienti da Google e avere contenuti per i social."></textarea>
+          <p class="err-msg" data-err-for="srv-msg" hidden>Scrivi brevemente il link del sito o la tua richiesta.</p>
+        </div>
+        <label class="check-row">
+          <input id="srv-priv" type="checkbox" required>
+          <span>Ho letto l'<a href="/privacy-policy/">Informativa Privacy</a> e accetto che i dati siano usati solo per rispondere a questa richiesta.</span>
+        </label>
+        <p class="err-msg" data-err-for="srv-priv" hidden style="margin-bottom:0.85rem;">Conferma di aver letto l'informativa privacy.</p>
+        <button class="btn btn-primary" type="submit">Invia richiesta scritta</button>
+        <div class="form-status js-form-status" hidden role="status" aria-live="polite"></div>
+        <p class="form-note">Preferisci scrivere direttamente? Invia un'email a <a class="nw" href="mailto:{esc(site['email'])}">{esc(site['email'])}</a> · {esc(site['brand'])} · <span class="nw">P.IVA&nbsp;{esc(site['piva'])}</span>.</p>
+      </form>
+    </div>
+  </div>
+</section>"""
+    write_text(
+        DIST_DIR / "servizio-blog" / "index.html",
+        render_page(
+            site,
+            title=f"Blog per siti aziendali, e-commerce e qualsiasi sito · {site['site_name']}",
+            description="Creiamo e gestiamo il blog per il tuo sito aziendale, e-commerce o attività: visite organiche da Google, risposte ai clienti e contenuti pronti per i social.",
+            canonical_path="/servizio-blog/",
+            body_html=servizio_body,
+            nav_current="/servizio-blog/",
+            json_ld_list=servizio_json_ld,
+        ),
+    )
+
     # 5. sitemap.xml
     urls_xml = [
-        (site["base_url"] + "/", "2026-12-17", "1.0"),
+        (site["base_url"] + "/", "2026-12-20", "1.0"),
+        (f"{site['base_url']}/servizio-blog/", "2026-12-20", "0.9"),
         *[(f"{site['base_url']}/{n['slug']}/", "2026-12-17", "0.9") for n in site["niches"]],
         *[(site["base_url"] + a["url_path"], a["updated"], "0.8") for a in articles],
         *[(f"{site['base_url']}/tools/{t['file']}", "2026-12-17", "0.8") for t in free_tools],
