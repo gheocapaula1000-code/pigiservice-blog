@@ -535,3 +535,64 @@ a:hover { color: var(--accent-hover); }
   background: var(--ok-bg);
   color: var(--ok-ink);
 }
+
+/* Service / Explanation Page Steps */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.15rem;
+}
+.step-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 0.95rem;
+  border: 1px solid #BFDBFE;
+}
+.step-card h3 {
+  margin: 0.15rem 0 0;
+  font-size: 1.08rem;
+}
+.step-card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.section-next {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+.service-highlight {
+  background: var(--accent-soft);
+  border: 1.5px solid #BFDBFE;
+  border-radius: var(--radius);
+  padding: clamp(1.35rem, 3vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.service-highlight h2 {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.8vw, 1.65rem);
+}
+.service-highlight p {
+  margin: 0;
+  max-width: 64ch;
+}
