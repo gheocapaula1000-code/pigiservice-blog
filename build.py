@@ -294,6 +294,7 @@ def render_page(
 <head>
   <meta charset="utf-8">
   <meta name="google-site-verification" content="OY_ax2BUA9IBOO_AhyvhOrnVYTDHSSLXreV3y1R_yz8">
+  <meta name="google-site-verification" content="0fFd-RTEPDMavDtKo6JlooCuJC7tpKjek_XSzUtKjxU">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
   <title>{esc(title)}</title>
