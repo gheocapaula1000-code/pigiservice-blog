@@ -935,7 +935,7 @@ def main() -> None:
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Percorso"><a href="/">Home</a> <span>/</span> <span>Blog per il tuo sito</span></nav>
     <span class="badge" style="background:#EFF6FF;color:#0F4C81;margin-bottom:0.85rem;">Servizio Blog · Altravì / {esc(site['brand'])}</span>
-    <h1>Blog per siti aziendali, e-commerce e qualsiasi tipo di sito</h1>
+    <h1>Blog per siti aziendali, <span class="nw">e-commerce</span> e qualsiasi tipo di sito</h1>
     <p class="hero-lead">Un blog curato e gestito al posto tuo: porta visite da Google nel tempo, risponde alle domande dei clienti prima dell'acquisto e ti fornisce contenuti già pronti per i tuoi canali social. Zero tecnicismi, zero tempo sottratto al tuo lavoro.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#richiedi">Richiedi una proposta per il tuo sito</a>
@@ -1153,6 +1153,10 @@ def main() -> None:
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap_entries}\n</urlset>\n',
     )
 
+    # 5b. CNAME per dominio personalizzato GitHub Pages
+    if (ROOT / "CNAME").exists():
+        shutil.copy2(ROOT / "CNAME", DIST_DIR / "CNAME")
+
     # 6. robots.txt
     write_text(
         DIST_DIR / "robots.txt",
@@ -1198,9 +1202,3 @@ def main() -> None:
         for iss in issues:
             print(" -", iss)
         raise SystemExit(1)
-    else:
-        print("Audit conformità: OK (0 problemi)")
-
-
-if __name__ == "__main__":
-    main()
