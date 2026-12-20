@@ -1203,3 +1203,6 @@ def main() -> None:
         for iss in issues:
             print(" -", iss)
         raise SystemExit(1)
+
+if __name__ == "__main__":
+    main()
