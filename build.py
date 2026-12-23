@@ -301,6 +301,15 @@ def render_page(
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{esc(canonical)}">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=1">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=1">
+  <link rel="manifest" href="/manifest.webmanifest?v=1">
+  <meta name="theme-color" content="#0F4C81">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Blog">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <script>window.addEventListener("beforeinstallprompt",function(e){{e.preventDefault();window.__blogDeferredPrompt=e;window.dispatchEvent(new Event("blog:installable"));}});if("serviceWorker" in navigator){{window.addEventListener("load",function(){{navigator.serviceWorker.register("/sw.js").catch(function(){{}});}});}}</script>
   <link rel="alternate" type="application/rss+xml" title="{esc(site['site_name'])}" href="/feed.xml">
   <meta property="og:locale" content="it_IT">
   <meta property="og:type" content="{esc(og_type)}">
@@ -352,6 +361,7 @@ def render_page(
     </div>
   </footer>
   <script src="/assets/app.js" defer></script>
+  <script src="/assets/install.js" defer></script>
 </body>
 </html>
 """
@@ -1162,6 +1172,10 @@ def main() -> None:
         DIST_DIR / "sitemap.xml",
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap_entries}\n</urlset>\n',
     )
+
+    # 5a. PWA: manifest, service worker, icone alla root
+    if (ROOT / "pwa").exists():
+        shutil.copytree(ROOT / "pwa", DIST_DIR, dirs_exist_ok=True)
 
     # 5b. CNAME per dominio personalizzato GitHub Pages
     if (ROOT / "CNAME").exists():

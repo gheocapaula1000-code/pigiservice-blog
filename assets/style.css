@@ -596,3 +596,14 @@ a:hover { color: var(--accent-hover); }
   margin: 0;
   max-width: 64ch;
 }
+
+/* Banner Installa PWA — fisso in basso, fuori dal flusso (zero CLS) */
+.install-bar { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 50; display: flex; align-items: center; gap: 12px; max-width: 560px; margin: 0 auto; padding: 10px 12px; background: #fff; color: var(--ink); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 8px 28px rgba(15, 23, 42, .16); font-size: .9rem; line-height: 1.4; }
+.install-bar img { flex: none; border-radius: 10px; }
+.install-text { margin: 0; flex: 1; }
+.install-go, .install-close { flex: none; border: 0; border-radius: var(--radius-sm); padding: 8px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+.install-go { background: var(--accent); color: #fff; }
+.install-go:hover { background: var(--accent-hover); }
+.install-close { background: transparent; color: var(--muted); padding: 8px 6px; }
+html.has-install-bar body { padding-bottom: 88px; }
+@media (max-width: 420px) { .install-bar { font-size: .84rem; gap: 8px; } }
