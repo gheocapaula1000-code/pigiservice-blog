@@ -47,6 +47,8 @@ Portare traffico a pagamento su una pagina che impiega cinque o sei secondi ad a
 
 Se oltre alla velocità vuoi verificare anche gli ostacoli tecnici di accessibilità nel codice, su [OneQuix](https://onequix.com/) trovi sia l'intervento di velocizzazione (390 € una tantum) sia l'audit di accessibilità web (da 290 € una tantum).
 
+Un sito veloce è anche la base giusta per un blog che porti visite da Google nel tempo: se vuoi affiancarne uno al tuo sito senza scriverlo tu, scopri il nostro [servizio blog per aziende ed e-commerce](/servizio-blog/).
+
 ## Fonti ufficiali e approfondimenti
 
 - [web.dev — Web Vitals e soglie ufficiali Core Web Vitals](https://web.dev/articles/vitals?hl=it)

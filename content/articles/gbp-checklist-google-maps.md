@@ -84,6 +84,8 @@ No. La guida ufficiale di Google vieta espressamente di offrire prodotti, serviz
 ### Se lavoro solo a domicilio senza negozio aperto al pubblico, posso aprire la scheda?
 Sì. Le linee guida prevedono il profilo anche per le attività che operano presso il domicilio del cliente, indicando con precisione l'area coperta dal servizio invece di un indirizzo aperto al pubblico.
 
+Oltre alla scheda su Maps, anche articoli utili sul tuo sito aiutano i clienti a trovarti quando cercano risposte: se vuoi un blog curato e gestito al posto tuo, guarda il nostro [servizio blog per siti aziendali ed e-commerce](/servizio-blog/).
+
 ## Prossimo passo pratico
 
 Dedica venti minuti questa settimana ad aprire la tua scheda da smartphone come farebbe un nuovo cliente: controlla nome, categoria principale, orari speciali, foto recenti e link al sito. Se preferisci una verifica tecnica esterna della tua scheda Google Business Profile insieme alla coerenza con il sito web, puoi partire dall'analisi gratuita disponibile su [OneQuix](https://onequix.com/#ristoranti).

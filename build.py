@@ -601,7 +601,7 @@ def main() -> None:
         DIST_DIR / "index.html",
         render_page(
             site,
-            title=f"{site['site_name']} · {site['tagline']}",
+            title="Altravì Blog — Guide pratiche su PMI, casa, diritti e viaggi",
             description=site["description"],
             canonical_path="/",
             body_html=home_body,
@@ -921,6 +921,14 @@ def main() -> None:
         },
         {
             "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": site["base_url"] + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Servizio Blog", "item": f"{site['base_url']}/servizio-blog/"},
+            ],
+        },
+        {
+            "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
                 {
@@ -1046,6 +1054,7 @@ def main() -> None:
       <span class="badge" style="background:#FFFFFF;color:#0F4C81;border:1px solid #BFDBFE;">Esempio reale già online</span>
       <h2>Vuoi vedere subito com'è fatto un blog finito?</h2>
       <p>Stai già navigando un esempio concreto: <strong>blog.altravi.com</strong> è un blog completo, veloce da telefono, organizzato per categorie, con articoli chiari, strumenti gratuiti interattivi, sitemap per Google e inviti all'azione in ogni pagina.</p>
+      <p>Tre esempi concreti già pubblicati: una guida tecnica per PMI su <a href="/articoli/sito-lento-smartphone-google-pagespeed/">come capire perché il sito è lento da smartphone con PageSpeed</a>, una guida sui diritti dei consumatori su <a href="/articoli/rimborso-ritardo-treno-volo/">rimborso per ritardo di treni e voli</a> e un <a href="/tools/calcolatore-commissioni-ristorante.html">calcolatore gratuito delle commissioni per ristoranti</a>.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/">Esplora blog.altravi.com &rarr;</a>
         <a class="btn btn-secondary" href="#richiedi">Voglio un blog così per il mio sito</a>
@@ -1125,8 +1134,8 @@ def main() -> None:
         DIST_DIR / "servizio-blog" / "index.html",
         render_page(
             site,
-            title=f"Blog per siti aziendali, e-commerce e qualsiasi sito · {site['site_name']}",
-            description="Creiamo e gestiamo il blog per il tuo sito aziendale, e-commerce o attività: visite organiche da Google, risposte ai clienti e contenuti pronti per i social.",
+            title="Creazione e gestione blog aziendale ed e-commerce | Altravì",
+            description="Creiamo e gestiamo il blog per il tuo sito aziendale o e-commerce: articoli chiari, veloci e SEO-friendly per portare visite organiche da Google nel tempo.",
             canonical_path="/servizio-blog/",
             body_html=servizio_body,
             nav_current="/servizio-blog/",

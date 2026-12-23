@@ -49,6 +49,8 @@ Se gestisci anche buoni regalo, pacchetti degustazione o tessere fedeltà per i 
 
 Vuoi fare i conti precisi sul tuo locale? Prova subito il nostro **[Calcolatore gratuito delle commissioni ristorante](/tools/calcolatore-commissioni-ristorante.html)** per stimare il costo annuo e triennale delle commissioni a coperto rispetto alla prenotazione diretta.
 
+Per ridurre la dipendenza dalle piattaforme conviene anche portare visite dirette al proprio sito: un blog con guide e novità del locale aiuta a farlo nel tempo, e se vuoi affidarne la gestione puoi leggere come funziona il nostro [servizio blog per ristoranti e aziende](/servizio-blog/).
+
 ## Fonti ufficiali e approfondimenti
 
 - [Quandoo — Comunicazione ufficiale sulla chiusura dei servizi](https://www.quandoo.it/important-update)
