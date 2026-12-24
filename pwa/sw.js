@@ -1,13 +1,28 @@
 /* Blog Altra Vì — Service Worker SEO-safe: network-first per HTML, mai cache per sitemap/robots */
-const CACHE = "blog-static-v1";
+const CACHE = "blog-static-v2";
 const OFFLINE = "/offline.html";
 const PRECACHE = [OFFLINE, "/assets/style.css", "/favicon.png?v=1", "/apple-touch-icon.png?v=1", "/icons/icon-192.png?v=1", "/icons/icon-512.png?v=1"];
+
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  e.waitUntil(
+    caches.open(CACHE)
+      .then((c) => c.addAll(PRECACHE))
+      .then(() => {
+        if (!self.registration.active) return self.skipWaiting();
+      })
+  );
 });
+
+self.addEventListener("message", (e) => {
+  if (e.data === "SKIP_WAITING" || (e.data && e.data.type === "SKIP_WAITING")) {
+    e.waitUntil(self.skipWaiting());
+  }
+});
+
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
+
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET") return;
