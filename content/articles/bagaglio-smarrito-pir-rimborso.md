@@ -86,4 +86,4 @@ Sulla pagina dedicata alla mancata riconsegna, ENAC precisa che per smarrimento 
 
 ---
 
-**Prossimo passo**: prima del prossimo volo fotografa la valigia chiusa e il talloncino di identificazione bagaglio appena lo ricevi al check-in, così avrai già metà del fascicolo pronto sul telefono in caso di imprevisto. Trovi altre guide pratiche su [Pi.Gi Service](https://pigiservice.com/).
+**Prossimo passo**: prima del prossimo volo fotografa la valigia chiusa e il talloncino di identificazione bagaglio appena lo ricevi al check-in, così avrai già metà del fascicolo pronto sul telefono in caso di imprevisto. Trovi altre guide pratiche sul [blog di Altravì](https://blog.altravi.com/).

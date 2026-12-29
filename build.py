@@ -219,7 +219,7 @@ def render_qa_and_form(
   <form class="qform js-reader-form" action="{esc(site['sendm8_action'])}" method="POST" novalidate>
     <h3>Fai una domanda o lascia un commento</h3>
     <p class="form-note" style="margin-top:0;margin-bottom:1rem;">Scrivici il tuo dubbio: lo leggiamo per iscritto e aggiorniamo la guida con le risposte più utili per tutti.</p>
-    <input type="hidden" name="Origine" value="Blog Pi.Gi Service">
+    <input type="hidden" name="Origine" value="Blog Altravì">
     <input type="hidden" name="Argomento" value="{esc(context_label)}">
     <div class="hp-field" aria-hidden="true">
       <label for="{esc(form_id_prefix)}-hp">Non compilare</label>
@@ -347,11 +347,11 @@ def render_page(
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="foot-brand">{esc(site['site_name'])} · un progetto editoriale di {esc(site['brand'])}</p>
-      <p class="foot-meta"><span class="nw">P.IVA&nbsp;{esc(site['piva'])}</span> · <span class="nw">{esc(site['city'])}</span> · <a class="nw" href="mailto:{esc(site['email'])}">{esc(site['email'])}</a></p>
+      <p class="foot-brand">{esc(site['site_name'])}</p>
+      <p class="foot-meta">Dati legali e fiscali: Pi.Gi Service di Gheoca Paula · Via Guido Reni 8, 35133 <span class="nw">{esc(site['city'])}</span> (PD) · <span class="nw">P.IVA&nbsp;{esc(site['piva'])}</span> · <a class="nw" href="mailto:{esc(site['email'])}">{esc(site['email'])}</a></p>
       <nav class="foot-links" aria-label="Collegamenti utili e legali">
-        <a href="https://altravi.com/" target="_blank" rel="noopener noreferrer">Altravì</a>
-        <a href="https://pigiservice.com/" target="_blank" rel="noopener noreferrer">Catalogo Pi.Gi Service</a>
+        
+        <a href="https://altravi.com/">Gruppo Altravì</a>
         <a href="https://onequix.com/" target="_blank" rel="noopener noreferrer">OneQuix</a>
         <a href="/privacy-policy/">Informativa Privacy</a>
         <a href="/cookie-policy/">Cookie</a>
@@ -574,7 +574,7 @@ def main() -> None:
 
 <section class="section section-alt">
   <div class="wrap">
-    {render_qa_and_form(site, home_qa, "Homepage - Guide Pi.Gi Service", "home")}
+    {render_qa_and_form(site, home_qa, "Homepage - Guide Altravì", "home")}
   </div>
 </section>"""
 
@@ -651,8 +651,8 @@ def main() -> None:
             tools_block = f"""<section class="section section-alt" aria-labelledby="t-tools">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="t-tools">Strumenti utili Pi.Gi Service per questa sezione</h2>
-      <p>Servizi e applicazioni web realizzate da Pi.Gi Service collegate ai temi trattati nelle guide.</p>
+      <h2 id="t-tools">Strumenti utili del Gruppo Altravì per questa sezione</h2>
+      <p>App semplici del Gruppo Altravì collegate ai temi trattati nelle guide.</p>
     </div>
     <div class="grid-2">
       {t_cards}
@@ -860,7 +860,7 @@ def main() -> None:
 <h2>Natura dei contenuti</h2>
 <p>Tutte le guide pubblicate hanno scopo puramente informativo ed educativo e citano fonti ufficiali verificate al momento della stesura o dell'aggiornamento. I contenuti non costituiscono consulenza legale, fiscale, finanziaria o assicurativa personalizzata e non offrono garanzie legali su casi specifici.</p>
 <h2>Collegamenti esterni</h2>
-<p>Le guide includono collegamenti a portali istituzionali e ad alcuni servizi o applicazioni web di Pi.Gi Service. Ogni sito esterno risponde in autonomia dei propri contenuti e condizioni.</p>""",
+<p>Le guide includono collegamenti a portali istituzionali e ad alcune app del Gruppo Altravì. Ogni sito esterno risponde in autonomia dei propri contenuti e condizioni.</p>""",
         ),
     }
 
@@ -953,7 +953,7 @@ def main() -> None:
     servizio_body = f"""<section class="hero">
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Percorso"><a href="/">Home</a> <span>/</span> <span>Blog per il tuo sito</span></nav>
-    <span class="badge" style="background:#EFF6FF;color:#0F4C81;margin-bottom:0.85rem;">Servizio Blog · Altravì / {esc(site['brand'])}</span>
+    <span class="badge" style="background:#EFF6FF;color:#0F4C81;margin-bottom:0.85rem;">Servizio Blog · Gruppo Altravì</span>
     <h1>Blog per siti aziendali, <span class="nw">e-commerce</span> e qualsiasi tipo di sito</h1>
     <p class="hero-lead">Un blog curato e gestito al posto tuo: porta visite da Google nel tempo, risponde alle domande dei clienti prima dell'acquisto e ti fornisce contenuti già pronti per i tuoi canali social. Zero tecnicismi, zero tempo sottratto al tuo lavoro.</p>
     <div class="hero-actions">
@@ -1135,7 +1135,7 @@ def main() -> None:
         <p class="err-msg" data-err-for="srv-priv" hidden style="margin-bottom:0.85rem;">Conferma di aver letto l'informativa privacy.</p>
         <button class="btn btn-primary" type="submit">Invia richiesta scritta</button>
         <div class="form-status js-form-status" hidden role="status" aria-live="polite"></div>
-        <p class="form-note">Preferisci scrivere direttamente? Invia un'email a <a class="nw" href="mailto:{esc(site['email'])}">{esc(site['email'])}</a> · {esc(site['brand'])} · <span class="nw">P.IVA&nbsp;{esc(site['piva'])}</span>.</p>
+        <p class="form-note">Preferisci scrivere direttamente? Invia un'email a <a class="nw" href="mailto:{esc(site['email'])}">{esc(site['email'])}</a>.</p>
       </form>
     </div>
   </div>

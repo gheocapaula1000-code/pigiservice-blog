@@ -97,4 +97,4 @@ Attivarlo prima della partenza sotto Wi-Fi è quasi sempre più sicuro: eviti ch
 
 ---
 
-**Prossimo passo**: confronta oggi la tariffa extra-UE del tuo operatore per la meta del prossimo viaggio con l'elenco dei criteri eSIM qui sopra e imposta i blocchi dati sul telefono prima di chiudere la valigia. Trovi altre guide pratiche su [Pi.Gi Service](https://pigiservice.com/).
+**Prossimo passo**: confronta oggi la tariffa extra-UE del tuo operatore per la meta del prossimo viaggio con l'elenco dei criteri eSIM qui sopra e imposta i blocchi dati sul telefono prima di chiudere la valigia. Trovi altre guide pratiche sul [blog di Altravì](https://blog.altravi.com/).
