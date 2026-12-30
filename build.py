@@ -390,7 +390,12 @@ def audit_dist(dist_dir: Path) -> list[str]:
         txt = p.read_text(encoding="utf-8", errors="ignore")
         low = txt.lower()
         for phrase in forbidden_phrases:
-            if phrase in low:
+            hay = low
+            # Dal 29/12/2026 la dicitura legale richiesta è solo nella riga
+            # «Dati legali e fiscali: Pi.Gi Service di Gheoca Paula».
+            if phrase == "di gheoca paula":
+                hay = hay.replace("dati legali e fiscali: pi.gi service di gheoca paula", "")
+            if phrase in hay:
                 issues.append(f"{p.relative_to(dist_dir)}: frase vietata '{phrase}'")
         # Check visible text for standalone AI/IA/KI
         clean_txt = re.sub(r"<script[\s\S]*?</script>", " ", txt)
