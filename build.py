@@ -543,7 +543,7 @@ def main() -> None:
   <div class="wrap">
     <span class="eyebrow">Guide indipendenti e verificate</span>
     <h1>Risposte pratiche per imprese, casa e viaggi</h1>
-    <p class="hero-lead">Tre sezioni verticali costruite su fonti ufficiali (Google, ARERA, AGCOM, IVASS, MIMIT e Farnesina), senza giri di parole e con uno spazio aperto alle domande reali dei lettori.</p>
+    <p class="hero-lead">Tre sezioni di guide costruite su fonti ufficiali (Google, ARERA, AGCOM, IVASS, MIMIT e Farnesina), senza giri di parole e con uno spazio aperto alle domande reali dei lettori.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#ultime-guide">Leggi le guide</a>
       <a class="btn btn-secondary" href="#domande-lettori">Fai una domanda alla redazione</a>
