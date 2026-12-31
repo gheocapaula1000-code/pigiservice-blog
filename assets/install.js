@@ -23,7 +23,10 @@
       '<p class="install-text">' + text + '</p>' +
       (withButton ? '<button type="button" class="install-go">Installa</button>' : '') +
       '<button type="button" class="install-close">Non ora</button>';
-    document.body.appendChild(bar);
+    // Nel flusso della pagina, subito dopo l'intestazione: così non copre titoli e testi.
+    var header = document.querySelector("header");
+    if (header && header.parentNode) header.insertAdjacentElement("afterend", bar);
+    else document.body.appendChild(bar);
     document.documentElement.classList.add("has-install-bar");
     bar.querySelector(".install-close").addEventListener("click", function () { hide(true); });
     var go = bar.querySelector(".install-go");
