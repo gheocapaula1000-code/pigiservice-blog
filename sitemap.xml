@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://blog.altravi.com/</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://blog.altravi.com/privacy-policy/</loc></url>
-  <url><loc>https://blog.altravi.com/note-legali/</loc></url>
-  <url><loc>https://blog.altravi.com/cookie-policy/</loc></url>
+  <url><loc>https://blog.altravi.com/privacy-policy/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://blog.altravi.com/note-legali/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://blog.altravi.com/cookie-policy/</loc><lastmod>2027-01-02</lastmod></url>
 </urlset>
