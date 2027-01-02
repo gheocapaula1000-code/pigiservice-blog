@@ -1,5 +1,5 @@
 /* Blog Altravì — Service Worker SEO-safe: network-first per HTML, mai cache per sitemap/robots */
-const CACHE = "blog-static-v2";
+const CACHE = "blog-static-v3-in-arrivo";
 const OFFLINE = "/offline.html";
 const PRECACHE = [OFFLINE, "/assets/style.css", "/favicon.png?v=1", "/apple-touch-icon.png?v=1", "/icons/icon-192.png?v=1", "/icons/icon-512.png?v=1"];
 
@@ -8,7 +8,7 @@ self.addEventListener("install", (e) => {
     caches.open(CACHE)
       .then((c) => c.addAll(PRECACHE))
       .then(() => {
-        if (!self.registration.active) return self.skipWaiting();
+        return self.skipWaiting();
       })
   );
 });
