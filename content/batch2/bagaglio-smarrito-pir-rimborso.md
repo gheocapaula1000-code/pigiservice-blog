@@ -1,5 +1,7 @@
 ---
 title: "Bagaglio smarrito o danneggiato in aereo: procedura PIR e rimborso passo passo"
+seo_title: "Bagaglio smarrito o danneggiato in aereo: procedura PIR e rimborso passo passo (2027)"
+updated: "2027-01-02"
 slug: "bagaglio-smarrito-pir-rimborso"
 niche: "viaggi-esim"
 description: "Bagaglio smarrito o rotto in aereo: procedura PIR in aeroporto, termini di 7 e 21 giorni e limiti di risarcimento verificati su ENAC e norme UE."

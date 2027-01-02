@@ -1,10 +1,11 @@
 ---
 slug: quandoo-chiude-prenotazioni-dirette-ristoranti
-title: Quandoo chiude il 31 dicembre 2026: come passare alle prenotazioni dirette senza commissioni a coperto
-description: Guida pratica per i ristoranti italiani che usavano Quandoo: cosa succede entro il 31 dicembre 2026 e come spostare le prenotazioni sul proprio sito senza pagare commissioni a coperto.
+title: Dopo la chiusura di Quandoo a fine 2026: come passare alle prenotazioni dirette senza commissioni a coperto
+seo_title: Dopo Quandoo: come attivare le prenotazioni dirette per il ristorante nel 2027
+description: Guida pratica per i ristoranti italiani che usavano Quandoo: come togliere i vecchi collegamenti e spostare le prenotazioni sul proprio sito senza pagare commissioni a coperto.
 niche: pmi-ristoranti
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2027-01-02
 read_time: 5 min
 tags: Ristoranti, Quandoo, Prenotazioni dirette, Menu QR
 cta_title: Vuoi sostituire Quandoo sul tuo sito senza rifarlo?
@@ -13,7 +14,7 @@ cta_url: https://onequix.com/
 cta_label: Richiedi l'analisi gratuita su OneQuix
 ---
 
-Per molti ristoranti italiani il 2026 segna un passaggio obbligato nella gestione dei tavoli online. Secondo la comunicazione ufficiale pubblicata su [Quandoo Important Update](https://www.quandoo.it/important-update), i servizi rivolti ai clienti sono cessati dal **1° ottobre 2026**, mentre il **31 dicembre 2026** verranno disattivati definitivamente il sito, l'app e l'infrastruttura residua.
+Per molti ristoranti italiani il 2026 ha segnato un passaggio obbligato nella gestione dei tavoli online. Secondo la comunicazione ufficiale pubblicata su [Quandoo Important Update](https://www.quandoo.it/important-update), i servizi rivolti ai clienti sono cessati dal **1° ottobre 2026**, mentre la disattivazione definitiva del sito, dell'app e dell'infrastruttura residua era prevista per il **31 dicembre 2026**.
 
 Chi ha ancora un pulsante o un widget Quandoo collegato al proprio sito web o alla scheda Google rischia di far arrivare i clienti su una pagina spenta o su un modulo che non registra più alcuna prenotazione. La buona notizia è che non serve rifare l'intero sito né passare per forza a un altro portale con commissioni per ogni coperto.
 

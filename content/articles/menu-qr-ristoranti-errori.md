@@ -1,10 +1,11 @@
 ---
 slug: menu-qr-ristoranti-errori
 title: Menu QR per ristoranti fatto bene: errori che fanno scappare i clienti da smartphone
+seo_title: Menu QR per ristoranti fatto bene: errori che fanno scappare i clienti da smartphone (2027)
 description: Come progettare un menu QR per ristoranti veloce, leggibile su smartphone e chiaro sugli allergeni, evitando gli errori che stancano i clienti al tavolo.
 niche: pmi-ristoranti
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2027-01-02
 read_time: 7 min
 tags: Ristoranti, Menu QR, Smartphone, Esperienza Cliente
 cta_title: Vuoi un sito e un menu digitale veloci davvero da smartphone?

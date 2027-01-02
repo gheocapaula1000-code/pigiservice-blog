@@ -1,5 +1,5 @@
 /* Blog Altravì — Service Worker SEO-safe: network-first per HTML, mai cache per sitemap/robots */
-const CACHE = "blog-static-v2";
+const CACHE = "blog-static-v2-2027";
 const OFFLINE = "/offline.html";
 const PRECACHE = [OFFLINE, "/assets/style.css", "/favicon.png?v=1", "/apple-touch-icon.png?v=1", "/icons/icon-192.png?v=1", "/icons/icon-512.png?v=1"];
 

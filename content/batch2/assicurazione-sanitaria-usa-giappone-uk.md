@@ -1,5 +1,7 @@
 ---
 title: "Assicurazione sanitaria USA, Giappone e UK: cosa copre il SSN e trappole da evitare"
+seo_title: "Assicurazione sanitaria USA, Giappone e UK: cosa copre il SSN e trappole da evitare (2027)"
+updated: "2027-01-02"
 slug: "assicurazione-sanitaria-usa-giappone-uk"
 niche: "viaggi-esim"
 description: "Guida verificata su assistenza sanitaria e polizze viaggio per Stati Uniti, Giappone e Regno Unito: ruolo di TEAM/NHS, massimali e clausole critiche."

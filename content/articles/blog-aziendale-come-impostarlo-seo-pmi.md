@@ -1,10 +1,11 @@
 ---
 slug: blog-aziendale-come-impostarlo-seo-pmi
 title: "Blog aziendale per PMI: come impostarlo per Google"
+seo_title: "Blog aziendale per PMI: come impostarlo per Google (2027)"
 description: "Come creare e gestire un blog aziendale utile ai clienti e leggibile da Google: struttura, argomenti, errori da evitare e checklist pratica."
 niche: pmi-ristoranti
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-02
 read_time: 7 min
 tags: Blog aziendale, SEO PMI, Contenuti organici, Sito aziendale
 cta_title: Vuoi un blog aziendale curato senza scriverlo tu?

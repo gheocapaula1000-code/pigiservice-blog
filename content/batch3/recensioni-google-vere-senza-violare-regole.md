@@ -1,5 +1,7 @@
 ---
 title: "Come raccogliere più recensioni vere su Google senza violare le regole"
+seo_title: "Come raccogliere più recensioni vere su Google senza violare le regole (2027)"
+updated: "2027-01-02"
 slug: "recensioni-google-vere-senza-violare-regole"
 niche: "pmi-ristoranti"
 description: "Guida pratica per locali e PMI: come chiedere recensioni autentiche su Google Maps, rispondere bene e segnalare abusi senza rischiare sanzioni."

@@ -1,5 +1,7 @@
 ---
 title: "Accessibilità siti web in Italia: Legge Stanca ed European Accessibility Act senza panico"
+seo_title: "Accessibilità siti web in Italia: Legge Stanca ed European Accessibility Act senza panico (2027)"
+updated: "2027-01-02"
 slug: "accessibilita-siti-eaa-legge-stanca"
 niche: "pmi-ristoranti"
 description: "Cosa prevedono davvero D.Lgs. 82/2022 e Legge 4/2004 in Italia: chi è coinvolto, esenzione microimprese, sanzioni ufficiali e controlli pratici."

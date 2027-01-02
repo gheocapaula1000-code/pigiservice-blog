@@ -1,10 +1,11 @@
 ---
 slug: come-leggere-bolletta-luce-gas-arera
 title: Come leggere la bolletta luce e gas e capire se stai pagando troppo (fonti ARERA)
+seo_title: Come leggere la bolletta luce e gas e capire se stai pagando troppo (fonti ARERA) (2027)
 description: Guida pratica alla nuova bolletta luce e gas introdotta da ARERA dal 1° luglio 2025: come usare Frontespizio, Scontrino dell'energia, Box dell'offerta e Il Portale Offerte.
 niche: risparmio-diritti
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2027-01-02
 read_time: 6 min
 tags: Bollette, ARERA, Risparmio Casa, Luce e Gas
 cta_title: Vuoi tenere sotto controllo spese, scadenze e bollette?
@@ -37,6 +38,12 @@ Per confrontare la tua bolletta con il mercato senza lasciare il numero di telef
 
 Inserendo il CAP, il consumo annuo letto in bolletta e il tipo di contratto (prezzo fisso o variabile), il portale calcola una stima della spesa annua complessiva includendo sia la quota variabile sia le quote fisse.
 
+## Luce nel primo trimestre 2027: cosa ha indicato ARERA
+
+Secondo il [comunicato ARERA del 30 dicembre 2026](https://www.arera.it/fileadmin/allegati/com_stampa/26/26.12.30_Comunicato_aggiornamento_Maggior_Tutela_I_TRIM_2027_vulnerabili.pdf), dal 1° gennaio al 31 marzo 2027 il prezzo di riferimento dell'energia elettrica è di **40,12 centesimi di euro per kWh, tasse incluse**. Questo valore riguarda i clienti vulnerabili in Maggior Tutela: il riferimento di ARERA è una famiglia che consuma 2.000 kWh all'anno con una potenza di 3 kW. Per questo tipo di cliente, ARERA stima un calo del **7,6%** della bolletta rispetto al trimestre precedente.
+
+Se sei nel mercato libero o hai un contratto per la tua attività, confronta invece i prezzi indicati nel tuo contratto. Dati aggiornati al 2 gennaio 2027.
+
 ## Controlli extra che evitano addebiti imprevisti
 
 - Verifica che le letture siano **effettive** e non stimate per più bimestri di fila.
@@ -48,3 +55,4 @@ Inserendo il CAP, il consumo annuo letto in bolletta e il tipo di contratto (pre
 - [ARERA — La nuova bolletta luce e gas dal 1° luglio 2025](https://www.arera.it/nuova-bolletta)
 - [ARERA — Lo Scontrino dell'energia](https://www.arera.it/bolletta/bolletta-dellelettricita/lo-scontrino-dellenergia)
 - [Il Portale Offerte — Comparatore pubblico ARERA](https://www.ilportaleofferte.it/)
+- [ARERA — Comunicato del 30 dicembre 2026 sull'elettricità nel primo trimestre 2027](https://www.arera.it/fileadmin/allegati/com_stampa/26/26.12.30_Comunicato_aggiornamento_Maggior_Tutela_I_TRIM_2027_vulnerabili.pdf)

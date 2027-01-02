@@ -1,5 +1,7 @@
 ---
 title: "Cambio fornitore luce, gas o fibra: come evitare penali nascoste e trappole nei contratti"
+seo_title: "Cambio fornitore luce, gas o fibra: come evitare penali nascoste e trappole nei contratti (2027)"
+updated: "2027-01-02"
 slug: "cambio-fornitore-luce-gas-fibra-penali"
 niche: "risparmio-diritti"
 description: "Regole ufficiali ARERA, AGCOM e Codice del consumo per cambiare fornitore di luce, gas o fibra senza costi imprevisti, penali o vincoli nascosti."
@@ -33,6 +35,12 @@ Ricorda inoltre di verificare se rientri nei requisiti ISEE per i bonus sociali 
 ### Diritto di ripensamento: 14 giorni (o 30 giorni porta a porta)
 
 Se hai concluso un contratto di luce, gas o servizi a distanza (online o per telefono) oppure fuori dai locali commerciali, il Codice del consumo (D.Lgs. 6 settembre 2005, n. 206) e la regolazione ARERA riconoscono il **diritto di ripensamento entro 14 giorni** senza dover fornire motivazioni e senza costi. Il termine sale a **30 giorni** per i contratti conclusi tramite visite porta a porta non richieste.
+
+### Luce nel primo trimestre 2027: cosa ha indicato ARERA
+
+Secondo il [comunicato ARERA del 30 dicembre 2026](https://www.arera.it/fileadmin/allegati/com_stampa/26/26.12.30_Comunicato_aggiornamento_Maggior_Tutela_I_TRIM_2027_vulnerabili.pdf), dal 1° gennaio al 31 marzo 2027 il prezzo di riferimento dell'energia elettrica è di **40,12 centesimi di euro per kWh, tasse incluse**. Questo valore riguarda i clienti vulnerabili in Maggior Tutela: il riferimento di ARERA è una famiglia che consuma 2.000 kWh all'anno con una potenza di 3 kW. Per questo tipo di cliente, ARERA stima un calo del **7,6%** della bolletta rispetto al trimestre precedente.
+
+Se sei nel mercato libero o hai un contratto per la tua attività, confronta invece i prezzi indicati nel tuo contratto. Dati aggiornati al 2 gennaio 2027.
 
 ## Fibra e telefonia: vincoli, costi di uscita e delibere AGCOM
 

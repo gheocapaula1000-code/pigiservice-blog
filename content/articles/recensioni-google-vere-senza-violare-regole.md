@@ -1,10 +1,11 @@
 ---
 slug: recensioni-google-vere-senza-violare-regole
 title: Come raccogliere più recensioni vere su Google senza violare le regole
+seo_title: Come raccogliere più recensioni vere su Google senza violare le regole (2027)
 description: Guida pratica per locali e PMI: come chiedere recensioni autentiche su Google Maps, rispondere bene e segnalare abusi senza rischiare sanzioni.
 niche: pmi-ristoranti
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2027-01-02
 read_time: 7 min
 tags: Google Maps, Recensioni, Local SEO, PMI
 cta_title: Vuoi sistemare il tuo Profilo Google e ricevere più clienti locali?

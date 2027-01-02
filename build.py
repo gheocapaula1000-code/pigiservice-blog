@@ -348,6 +348,7 @@ def render_page(
   <footer class="site-footer">
     <div class="wrap">
       <p class="foot-brand">{esc(site['site_name'])}</p>
+      <p class="foot-meta">© 2027 Pi.Gi Service. Tutti i diritti riservati.</p>
       <p class="foot-meta">Dati legali e fiscali: Pi.Gi Service di Gheoca Paula · Via Guido Reni 8, 35133 <span class="nw">{esc(site['city'])}</span> (PD) · <span class="nw">P.IVA&nbsp;{esc(site['piva'])}</span> · <a class="nw" href="mailto:{esc(site['email'])}">{esc(site['email'])}</a></p>
       <nav class="foot-links" aria-label="Collegamenti utili e legali">
         
@@ -616,7 +617,7 @@ def main() -> None:
         DIST_DIR / "index.html",
         render_page(
             site,
-            title="Altravì Blog — Guide pratiche su PMI, casa, diritti e viaggi",
+            title="Altravì Blog 2027 — Guide pratiche su PMI, casa, diritti e viaggi",
             description=site["description"],
             canonical_path="/",
             body_html=home_body,
@@ -702,7 +703,7 @@ def main() -> None:
             DIST_DIR / n["slug"] / "index.html",
             render_page(
                 site,
-                title=f"{n['name']} · {site['site_name']}",
+                title=f"{n['name']} 2027 · {site['site_name']}",
                 description=n["description"],
                 canonical_path=f"/{n['slug']}/",
                 body_html=niche_body,
@@ -829,7 +830,7 @@ def main() -> None:
             DIST_DIR / "articoli" / a["slug"] / "index.html",
             render_page(
                 site,
-                title=f"{a['title']} · {site['site_name']}",
+                title=f"{a.get('seo_title') or a['title']} · {site['site_name']}",
                 description=a["description"],
                 canonical_path=a["url_path"],
                 body_html=art_body,
@@ -1149,7 +1150,7 @@ def main() -> None:
         DIST_DIR / "servizio-blog" / "index.html",
         render_page(
             site,
-            title="Creazione e gestione blog aziendale ed e-commerce | Altravì",
+            title="Creazione e gestione blog aziendale ed e-commerce 2027 | Altravì",
             description="Creiamo e gestiamo il blog per il tuo sito aziendale o e-commerce: articoli chiari, veloci e SEO-friendly per portare visite organiche da Google nel tempo.",
             canonical_path="/servizio-blog/",
             body_html=servizio_body,
@@ -1160,14 +1161,14 @@ def main() -> None:
 
     # 5. sitemap.xml
     urls_xml = [
-        (site["base_url"] + "/", "2026-12-20", "1.0"),
-        (f"{site['base_url']}/servizio-blog/", "2026-12-20", "0.9"),
-        *[(f"{site['base_url']}/{n['slug']}/", "2026-12-17", "0.9") for n in site["niches"]],
+        (site["base_url"] + "/", "2027-01-02", "1.0"),
+        (f"{site['base_url']}/servizio-blog/", "2027-01-02", "0.9"),
+        *[(f"{site['base_url']}/{n['slug']}/", "2027-01-02", "0.9") for n in site["niches"]],
         *[(site["base_url"] + a["url_path"], a["updated"], "0.8") for a in articles],
-        *[(f"{site['base_url']}/tools/{t['file']}", "2026-12-17", "0.8") for t in free_tools],
-        (f"{site['base_url']}/privacy-policy/", "2026-12-17", "0.3"),
-        (f"{site['base_url']}/cookie-policy/", "2026-12-17", "0.3"),
-        (f"{site['base_url']}/note-legali/", "2026-12-17", "0.3"),
+        *[(f"{site['base_url']}/tools/{t['file']}", "2027-01-02", "0.8") for t in free_tools],
+        (f"{site['base_url']}/privacy-policy/", "2027-01-02", "0.3"),
+        (f"{site['base_url']}/cookie-policy/", "2027-01-02", "0.3"),
+        (f"{site['base_url']}/note-legali/", "2027-01-02", "0.3"),
     ]
     sitemap_entries = "\n".join(
         f"  <url><loc>{esc(u)}</loc><lastmod>{d}</lastmod><priority>{p}</priority></url>"
@@ -1212,6 +1213,8 @@ def main() -> None:
     <link>{esc(site['base_url'])}/</link>
     <description>{esc(site['description'])}</description>
     <language>it-it</language>
+    <copyright>© 2027 Pi.Gi Service</copyright>
+    <lastBuildDate>{datetime.strptime('2027-01-02', '%Y-%m-%d').strftime('%a, %d %b %Y 09:00:00 +0100')}</lastBuildDate>
 {rss_items}
   </channel>
 </rss>

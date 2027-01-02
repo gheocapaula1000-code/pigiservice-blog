@@ -1,5 +1,7 @@
 ---
 title: "Rimborso ritardo o cancellazione treno e volo: cosa spetta davvero per legge"
+seo_title: "Rimborso ritardo o cancellazione treno e volo: cosa spetta davvero per legge (2027)"
+updated: "2027-01-02"
 slug: "rimborso-ritardo-treno-volo"
 niche: "risparmio-diritti"
 description: "Scopri importi, soglie e procedure ufficiali in Italia ed Europa per ottenere rimborso o indennizzo in caso di ritardo o cancellazione di treni e voli."

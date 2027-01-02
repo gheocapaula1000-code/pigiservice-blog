@@ -1,5 +1,7 @@
 ---
 title: "Passaporto, ETA Regno Unito, ESTA USA e documenti 2027: cosa controllare prima di partire"
+seo_title: "Passaporto, ETA Regno Unito, ESTA USA e documenti 2027: cosa controllare prima di partire"
+updated: "2027-01-02"
 slug: "passaporto-eta-uk-esta-documenti-2027"
 niche: "viaggi-esim"
 description: "Costi ufficiali, validità e tempi per passaporto italiano, ETA UK (£20), ESTA USA ($40,62), Viaggiare Sicuri e novità UE EES/ETIAS nel 2027."

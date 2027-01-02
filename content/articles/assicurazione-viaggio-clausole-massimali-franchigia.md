@@ -1,10 +1,11 @@
 ---
 slug: assicurazione-viaggio-clausole-massimali-franchigia
 title: Assicurazione viaggio: quali clausole leggere davvero prima di partire (massimali, franchigia e rimborsi)
+seo_title: Assicurazione viaggio: quali clausole leggere davvero prima di partire (massimali, franchigia e rimborsi) (2027)
 description: Cosa significano massimale, franchigia, scoperto ed esclusioni secondo il Glossario IVASS e perché la Farnesina raccomanda una copertura sanitaria adeguata fuori dall'UE.
 niche: viaggi-esim-assicurazioni
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2027-01-02
 read_time: 6 min
 tags: Assicurazione Viaggio, IVASS, Viaggiare Sicuri, Massimali
 cta_title: Hai dubbi su una clausola o su una meta specifica?

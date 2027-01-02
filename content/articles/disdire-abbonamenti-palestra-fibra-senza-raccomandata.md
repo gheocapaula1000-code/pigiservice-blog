@@ -1,10 +1,11 @@
 ---
 slug: disdire-abbonamenti-palestra-fibra-senza-raccomandata
 title: Disdire abbonamenti, palestra o fibra senza raccomandata e senza perdere tempo: cosa dice la legge
+seo_title: Disdire abbonamenti, palestra o fibra senza raccomandata e senza perdere tempo: cosa dice la legge (2027)
 description: Diritto di ripensamento entro 14 giorni, recesso fibra e telefonia secondo AGCOM e Decreto Bersani, e regole pratiche per chiudere abbonamenti e palestre senza ostacoli inutili.
 niche: risparmio-diritti
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2027-01-02
 read_time: 6 min
 tags: Disdette, Diritti Consumatori, Fibra, Abbonamenti
 cta_title: Devi inviare una disdetta o contestare un addebito ricorrente?

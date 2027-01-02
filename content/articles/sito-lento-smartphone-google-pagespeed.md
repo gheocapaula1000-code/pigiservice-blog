@@ -1,10 +1,11 @@
 ---
 slug: sito-lento-smartphone-google-pagespeed
 title: Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti
+seo_title: Sito lento da smartphone: cosa controllare su Google PageSpeed e perché fa perdere clienti (2027)
 description: Come leggere i Core Web Vitals su Google PageSpeed Insights (LCP, INP e CLS) e individuare in pochi minuti cosa rallenta un sito aziendale o un e-commerce da telefono.
 niche: pmi-ristoranti
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2027-01-02
 read_time: 6 min
 tags: PageSpeed, Core Web Vitals, PMI, E-commerce
 cta_title: Vuoi velocizzare il tuo sito con report prima e dopo?

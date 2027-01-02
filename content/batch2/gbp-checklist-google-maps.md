@@ -1,5 +1,7 @@
 ---
 title: "Google Business Profile per attività locali: checklist completa per apparire su Google Maps"
+seo_title: "Google Business Profile per attività locali: checklist completa per apparire su Google Maps (2027)"
+updated: "2027-01-02"
 slug: "gbp-checklist-google-maps"
 niche: "pmi-ristoranti"
 description: "Checklist operativa per compilare e mantenere aggiornato il Profilo dell'attività su Google Maps seguendo le linee guida ufficiali."

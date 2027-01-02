@@ -1,10 +1,11 @@
 ---
 slug: blog-per-ecommerce-articoli-traffico-organico
 title: "Blog per e-commerce: quali articoli portano traffico"
+seo_title: "Blog per e-commerce: quali articoli portano traffico (2027)"
 description: "Come usare il blog di un e-commerce per attirare visite organiche da Google e guidare i clienti verso le schede prodotto senza sprecare budget."
 niche: pmi-ristoranti
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-02
 read_time: 7 min
 tags: Blog e-commerce, SEO e-commerce, Schede prodotto, Traffico organico
 cta_title: Vuoi un blog per il tuo e-commerce gestito da zero?

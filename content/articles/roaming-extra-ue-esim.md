@@ -1,10 +1,11 @@
 ---
 slug: roaming-extra-ue-esim
 title: Roaming extra-UE: costi con gli operatori italiani e quando conviene una eSIM
+seo_title: Roaming extra-UE: costi con gli operatori italiani e quando conviene una eSIM (2027)
 description: Tariffe roaming extra-UE verificate su TIM, Vodafone, WINDTRE e Iliad, differenza con le norme UE e criteri pratici per valutare una eSIM da viaggio.
 niche: viaggi-esim-assicurazioni
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2027-01-02
 read_time: 7 min
 tags: Roaming, eSIM, Viaggi Extra-UE, Telefonia
 cta_title: Stai per partire fuori dall'UE? Confronta prima il costo reale
@@ -19,6 +20,8 @@ Quando si parte verso una destinazione fuori dall'Unione Europea, lasciare attiv
 Nell'Unione Europea e nello Spazio Economico Europeo si applica il **Regolamento (UE) 2022/612**, entrato in vigore il 1° luglio 2022 e valido fino al 30 giugno 2032. La norma proroga il principio «roam like at home»: chiamate, SMS e traffico dati inclusi nel piano nazionale si usano durante i viaggi temporanei in UE senza sovrapprezzi, nel rispetto della politica di utilizzo corretto (che prevede controlli sul legame stabile e sul consumo su un periodo di almeno 4 mesi).
 
 Appena si supera il confine dell'area UE/SEE — ad esempio verso Stati Uniti, Giappone, Svizzera, Turchia, Balcani non UE o altre mete intercontinentali — quella tutela viene meno. Ogni operatore definisce in autonomia le proprie tariffe a consumo e i pacchetti dedicati per area geografica.
+
+**Novità dal 1° gennaio 2027:** il prezzo massimo che gli operatori possono applicarsi tra loro per i dati in roaming nell'UE è sceso da 1,10 euro per GB (valore del 2026) a **1 euro per GB**. Il limite resta di 1 euro per GB fino al 30 giugno 2032, salvo modifiche successive, secondo il [Regolamento (UE) 2022/612](https://eur-lex.europa.eu/eli/reg/2022/612/oj). Questo valore non riguarda le tariffe extra-UE. Dati aggiornati al 2 gennaio 2027.
 
 ## Quanto costa il roaming extra-UE con gli operatori italiani
 

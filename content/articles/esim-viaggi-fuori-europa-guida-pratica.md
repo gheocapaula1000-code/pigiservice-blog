@@ -1,10 +1,11 @@
 ---
 slug: esim-viaggi-fuori-europa-guida-pratica
 title: eSIM per viaggiare fuori dall'Europa: come funziona, quali telefoni la supportano e cosa controllare prima di partire
+seo_title: eSIM per viaggiare fuori dall'Europa: come funziona, quali telefoni la supportano e cosa controllare prima di partire (2027)
 description: Differenza tra roaming UE e viaggi extra-UE, requisiti tecnici per usare una eSIM dati all'estero e controlli essenziali da fare prima di salire in aereo.
 niche: viaggi-esim-assicurazioni
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2027-01-02
 read_time: 5 min
 tags: Viaggi, eSIM, Roaming, Smartphone
 cta_title: Hai un dubbio su eSIM o roaming per la tua prossima meta?
@@ -14,6 +15,8 @@ cta_label: Fai una domanda alla redazione
 ---
 
 Quando si viaggia all'interno dell'Unione Europea (e nei Paesi SEE aderenti), il regolamento europeo **"Roam Like at Home"** (Regolamento UE 2022/612, illustrato sul portale ufficiale [Commissione Europea — Roaming](https://digital-strategy.ec.europa.eu/it/policies/roaming)) permette di usare chiamate, SMS e una quota di dati del proprio piano italiano senza sovrapprezzi.
+
+**Novità dal 1° gennaio 2027:** il prezzo massimo che gli operatori possono applicarsi tra loro per i dati in roaming nell'UE è sceso da 1,10 euro per GB (valore del 2026) a **1 euro per GB**. Il limite resta di 1 euro per GB fino al 30 giugno 2032, salvo modifiche successive, secondo il [Regolamento (UE) 2022/612](https://eur-lex.europa.eu/eli/reg/2022/612/oj). Questo valore non riguarda le tariffe extra-UE. Dati aggiornati al 2 gennaio 2027.
 
 Appena si esce da questa area — ad esempio verso Stati Uniti, Regno Unito (a seconda delle condizioni del proprio operatore), Svizzera, Giappone, Emirati Arabi, Egitto o Marocco — il roaming dati con la SIM italiana può costare diversi euro per pochi megabyte. È qui che una **eSIM dati da viaggio** diventa una delle soluzioni più comode.
 

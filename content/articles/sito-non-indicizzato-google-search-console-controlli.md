@@ -1,10 +1,11 @@
 ---
 slug: sito-non-indicizzato-google-search-console-controlli
 title: "Sito non indicizzato su Google: 7 controlli pratici"
+seo_title: "Sito non indicizzato su Google: 7 controlli pratici (2027)"
 description: "Il tuo sito o blog non appare su Google? Ecco i 7 controlli ufficiali da fare in Google Search Console tra sitemap, robots.txt, canonical e URL."
 niche: pmi-ristoranti
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2027-01-02
 read_time: 8 min
 tags: Google Search Console, Indicizzazione Google, Sitemap, SEO tecnica
 cta_title: Vuoi un blog già impostato per l'indicizzazione su Google?

@@ -1,5 +1,7 @@
 ---
 title: "Acquisti online difettosi o pacco mai arrivato: garanzia legale, recesso e rimborso"
+seo_title: "Acquisti online difettosi o pacco mai arrivato: garanzia legale, recesso e rimborso (2027)"
+updated: "2027-01-02"
 slug: "acquisti-online-difettosi-garanzia-recesso-rimborso"
 niche: "risparmio-diritti"
 description: "Cosa prevede la legge italiana ed europea per acquisti online: garanzia legale di 24 mesi, diritto di recesso in 14 giorni e consegna entro 30 giorni."

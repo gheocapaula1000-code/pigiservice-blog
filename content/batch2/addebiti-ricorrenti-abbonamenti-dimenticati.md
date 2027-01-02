@@ -1,5 +1,7 @@
 ---
 title: "Come controllare gli addebiti ricorrenti sul conto e tagliare abbonamenti dimenticati"
+seo_title: "Come controllare gli addebiti ricorrenti sul conto e tagliare abbonamenti dimenticati (2027)"
+updated: "2027-01-02"
 slug: "addebiti-ricorrenti-abbonamenti-dimenticati"
 niche: "risparmio-diritti"
 description: "Guida pratica per scovare abbonamenti dimenticati, disdire su Google Play e App Store e conoscere i diritti di rimborso SEPA fino a 8 settimane o 13 mesi."
